@@ -1,5 +1,30 @@
 # TorkeToolkit — Update History (Changelog)
 
+## v3.4.0 (Disk & Partition Manager, Deep Windows Space Reducer, Customizable Client Post-Install, 43-App Debloater & Stability Overhaul)
+
+### Major New Features
+- **Native Disk & Partition Manager (`DiskPartitionManagerWindow` / `DiskPartitionManagerService`):**
+  - Built-in MiniTool-style visual disk & partition manager with strict protection against modifying the active Windows OS/boot partition: format (`NTFS` / `exFAT` / `FAT32`, quick/full), rename volume labels, shrink/extend volumes, create/delete partitions, assign/remove drive letters, initialize `GPT`/`MBR`, wipe secondary/USB disks, run `CHKDSK`, and validate/convert `MBR → GPT` (`mbr2gpt`).
+- **Deep Windows Space Reducer (`DeepWindowsSpaceReducerService` — MiniOS-Level Without Reinstalling):**
+  - One-click deep footprint reduction combining Hibernation off, Reserved Storage off, **`DISM /StartComponentCleanup /ResetBase`** (WinSxS), **CompactOS LZX**, superseded OEM `DriverStore` cleanup, heavy system caches (`SoftwareDistribution\Download`, Delivery Optimization, CBS/DISM/WER logs, `$Windows.~BT/~WS`), and NTFS USN Journal purge with real GB-freed reporting.
+  - Smart state detection and clear HRESULT explanations for `DISM` (`0x800F0975` / `0x80070032` / `3010`) and `compact.exe`.
+- **Customizable Client Post-Installer (`ClientPostInstallStore` / `ClientPostInstallEditorWindow`):**
+  - Customize the 1-Click Client Post-Install combo with catalog apps, *My Custom Apps*, and OnlyOffice Desktop; supports **JSON import/export** and **Tier 3 USB Portable (`client-postinstall.json`)** auto-sync.
+- **43-App Windows 10/11 Debloater + Non-Modal Bloatware Remover & Full Store Reinstall:**
+  - Expanded `BloatwareRemover` catalog to **43 apps** (Copilot, Camera, Clock & Alarms, Calculator, Photos, Paint/Paint 3D, Sticky Notes, Sound Recorder, New Outlook, Mail & Calendar, OneNote, Teams, Skype, Dev Home, Widgets, Bing Search/Finance/Sports, Xbox, etc.) with live installed detection and 45s per-package timeout.
+  - Added **Uninstall Microsoft Store** and **Full Robust Reinstall Microsoft Store** (clears blocking policies, restores 10 Store services, re-registers AppX manifests, runs `wsreset -i`).
+- **Enhanced Driver Center (`DriverCenterService` / `DriverCenterWindow`):**
+  - Improved GPU/video controller detection via `Win32_PnPEntity` fallback (catches uninstalled *3D Video Controller* / *VGA Compatible* devices with `NVIDIA` / `AMD Radeon` / `Intel Graphics` vendor identification).
+  - Added official manufacturer drivers advisory banner, **Search PC Drivers** button, and per-device **Search Web Drivers** browser query builder.
+
+### Reliability, UX & Bug Fixes
+- **Sequential Action Queue & Anti-Freeze UX:** main optimizations queue sequentially via `SemaphoreSlim` (never cancelling active tasks); `PcMigrationWindow` and `BloatwareRemoverWindow` run non-modal with throttled UI updates.
+- **PC Migration Live Speed & Browser Bookmarks:** 1 MB streaming buffer, sliding-window `MB/s` speed, live byte percentage, expanded browser support (Chrome, Edge, Brave, Vivaldi, Opera/GX, Chromium, Thorium, Arc, Firefox, LibreWolf, Waterfox, Floorp, Zen), open-file sharing, Netscape HTML export, and direct Chromium profile restore.
+- **Taskbar Pinning & Clean Reboot:** added `TaskbarPinHelper` (`AppUserModelID` + `[PreserveSig]` COM `IPropertyStore`) so TorkeToolkit can be pinned to the Windows taskbar without `0xc0000005` crashes, and guarded shutdown/reboot against `0xe0434352`.
+- **Action Center, Gaming/Battery Mutual Exclusion & Header:** preserved `WpnService`/`WpnUserService` and Store services in `OptimizeExtreme`/MiniOS; enforced mutual exclusion between Gaming modes and Extreme Battery Saver; fixed header search bar overlap when update badge appears.
+- **Installer, ESO & Silent Tooling:** fixed VLC direct URL (`download.videolan.org`), Brave standalone installer, `OpenEsoAsync` (`eso.exe` portable auto-download from Sordum), and replaced external PowerShell/CMD popups (Winget, Chocolatey, Tracert, Scheduled Tasks, NetStat) with silent integrated execution.
+- **AV False-Positive Hygiene:** removed `-EncodedCommand` Base64 PowerShell invocations, redundant `WindowStyle.Hidden`, and double single-file compression.
+
 ## v3.3.2 (PC-to-PC Migration with AES-256, Multi-CAB DCH Driver Center + Native PnP, Custom My Apps & Bug Fixes)
 
 ### Major New Features

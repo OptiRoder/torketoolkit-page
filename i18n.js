@@ -5,7 +5,7 @@
 const I18N_DATA = {
     es: {
         meta_title: "TorkeToolkit — Suite de Rendimiento, Mantenimiento y Taller para Windows",
-        meta_desc: "TorkeToolkit v3.3.2 — Software nativo de optimización, instalador inteligente de programas, monitor en vivo y suite técnica para Windows 10 y 11. Sin suscripciones ni telemetría.",
+        meta_desc: "TorkeToolkit v3.4.0 — Software nativo de optimización, instalador inteligente de programas, monitor en vivo y suite técnica para Windows 10 y 11. Sin suscripciones ni telemetría.",
         
         // Navbar
         nav_features: "Características",
@@ -19,7 +19,7 @@ const I18N_DATA = {
         nav_download_btn: "Descargar",
 
         // Hero
-        hero_badge: "TorkeToolkit v3.3.2 Oficial",
+        hero_badge: "TorkeToolkit v3.4.0 Oficial",
         hero_title_html: "La Suite Definitiva de <span class=\"gradient-text\">Rendimiento, Mantenimiento</span> y Taller para Windows",
         hero_sub: "Software nativo en C# (.NET 10) que optimiza la latencia del sistema, instala aplicaciones sin publicidad, diagnostica hardware en tiempo real y genera informes técnicos en PDF. Cero telemetría. Sin suscripciones mensuales.",
         hero_btn_installer: "Descargar Instalador (.exe)",
@@ -87,16 +87,16 @@ const I18N_DATA = {
 
         dl_c1_badge: "Recomendado",
         dl_c1_title: "Instalador Oficial",
-        dl_c1_sub: "Setup Asistido · .EXE (~60 MB)",
+        dl_c1_sub: "Setup Asistido · .EXE (~47 MB)",
         dl_c1_desc: "Instalación estándar guiada para Windows. Integra accesos directos en el Escritorio, menú Inicio y desinstalador completo en el Panel de Control.",
         dl_c1_f1_html: "Instalación en <code>Archivos de Programa</code>",
         dl_c1_f2: "Acceso directo en Menú Inicio y Escritorio",
         dl_c1_f3: "Desinstalador limpio integrado",
         dl_c1_f4: "Actualización automática asistida",
-        dl_c1_btn: "Descargar Instalador (v3.3.2)",
+        dl_c1_btn: "Descargar Instalador (v3.4.0)",
 
         dl_c2_title: "Edición Portable",
-        dl_c2_sub: "Sin Instalación · Standalone / ZIP (~60 MB)",
+        dl_c2_sub: "Sin Instalación · Standalone (.EXE ~148 MB)",
         dl_c2_desc: "Ideal para técnicos, soporte a domicilio o uso rápido. Extrae y ejecuta directamente en cualquier PC o pendrive USB sin alterar el registro.",
         dl_c2_f1: "No requiere instalación en el sistema",
         dl_c2_f2: "100% Autocontenido (.NET 10 integrado)",
@@ -128,7 +128,7 @@ const I18N_DATA = {
         p2_f2_html: "<strong>Todo lo de Nivel 1</strong> incluido",
         p2_f3_html: "Perfiles <strong>Gaming (FPS Boost)</strong> y Extremo",
         p2_f4: "Control Defender, Windows Update y BCD",
-        p2_f5: "Desinstalador de Bloatware Windows 10/11",
+        p2_f5: "Debloater 43 Apps Win10/11 + Reinstalación Store",
         p2_f6: "Optimizador de Red, Winsock y DNS Jumper",
         p2_btn: "Adquirir Nivel 2",
 
@@ -138,8 +138,8 @@ const I18N_DATA = {
         p3_f1_html: "<strong>PCs ILIMITADAS</strong> de clientes",
         p3_f2_html: "<strong>Modo Pendrive USB Portable</strong> de taller",
         p3_f3_html: "<strong>Informes Técnicos en PDF</strong> certificados",
-        p3_f4: "Reparación de Spooler, WinUpdate y WSReset",
-        p3_f5: "Suite de Rescate Live USB (Ventoy & Hiren's)",
+        p3_f4: "Gestor Discos/Particiones + Reductor Profundo WinSxS",
+        p3_f5: "Migración PC → PC (AES-256) + PostInstall JSON/USB",
         p3_f6: "Cifrador de archivos AES-256 & generador seguro",
         p3_btn: "Adquirir Nivel 3",
 
@@ -185,7 +185,7 @@ const I18N_DATA = {
 
     en: {
         meta_title: "TorkeToolkit — Windows Performance, Maintenance & Workshop Suite",
-        meta_desc: "TorkeToolkit v3.3.2 — Native optimization software, intelligent app installer, real-time hardware monitor, and IT workshop suite for Windows 10 & 11. No subscriptions, zero telemetry.",
+        meta_desc: "TorkeToolkit v3.4.0 — Native optimization software, intelligent app installer, real-time hardware monitor, and IT workshop suite for Windows 10 & 11. No subscriptions, zero telemetry.",
         
         // Navbar
         nav_features: "Features",
@@ -199,7 +199,7 @@ const I18N_DATA = {
         nav_download_btn: "Download",
 
         // Hero
-        hero_badge: "TorkeToolkit v3.3.2 Official",
+        hero_badge: "TorkeToolkit v3.4.0 Official",
         hero_title_html: "The Ultimate <span class=\"gradient-text\">Performance, Maintenance</span> & Workshop Suite for Windows",
         hero_sub: "Native C# (.NET 10) application that optimizes system latency, installs software clean and ad-free, diagnoses hardware in real time, and generates certified technical PDF reports. Zero telemetry. No monthly subscriptions.",
         hero_btn_installer: "Download Installer (.exe)",
@@ -267,16 +267,16 @@ const I18N_DATA = {
 
         dl_c1_badge: "Recommended",
         dl_c1_title: "Official Installer",
-        dl_c1_sub: "Guided Setup · .EXE (~60 MB)",
+        dl_c1_sub: "Guided Setup · .EXE (~47 MB)",
         dl_c1_desc: "Standard guided installation for Windows. Creates Desktop and Start Menu shortcuts with a clean Control Panel uninstaller.",
         dl_c1_f1_html: "Installs to <code>Program Files</code>",
         dl_c1_f2: "Start Menu & Desktop shortcuts",
         dl_c1_f3: "Clean uninstaller included",
         dl_c1_f4: "Assisted auto-update system",
-        dl_c1_btn: "Download Installer (v3.3.2)",
+        dl_c1_btn: "Download Installer (v3.4.0)",
 
         dl_c2_title: "Portable Edition",
-        dl_c2_sub: "No Installation · Standalone / ZIP (~60 MB)",
+        dl_c2_sub: "No Installation · Standalone (.EXE ~148 MB)",
         dl_c2_desc: "Ideal for technicians, on-site support, or quick portable use. Extract and run directly on any PC or USB flash drive without altering the registry.",
         dl_c2_f1: "No system installation required",
         dl_c2_f2: "100% Self-Contained (.NET 10 embedded)",
@@ -308,7 +308,7 @@ const I18N_DATA = {
         p2_f2_html: "<strong>Everything in Tier 1</strong> included",
         p2_f3_html: "<strong>Gaming (FPS Boost)</strong> & Extreme profiles",
         p2_f4: "Windows Defender, Windows Update & BCD control",
-        p2_f5: "Windows 10/11 Bloatware uninstaller",
+        p2_f5: "43-App Win10/11 Debloater + Store Reinstall",
         p2_f6: "Network Optimizer, Winsock & DNS Jumper",
         p2_btn: "Get Tier 2",
 
@@ -318,8 +318,8 @@ const I18N_DATA = {
         p3_f1_html: "<strong>UNLIMITED client PCs</strong>",
         p3_f2_html: "<strong>Portable USB Technician Mode</strong>",
         p3_f3_html: "Certified <strong>PDF Technical Reports</strong>",
-        p3_f4: "Spooler, Windows Update & WSReset repairs",
-        p3_f5: "Live USB Rescue Suite (Ventoy & Hiren's)",
+        p3_f4: "Disk & Partition Manager + Deep WinSxS Space Reducer",
+        p3_f5: "PC-to-PC Migration (AES-256) + Custom JSON/USB Post-Install",
         p3_f6: "AES-256 file encrypter & secure generator",
         p3_btn: "Get Tier 3",
 
@@ -365,7 +365,7 @@ const I18N_DATA = {
 
     pt: {
         meta_title: "TorkeToolkit — Suite de Desempenho, Manutenção e Oficina para Windows",
-        meta_desc: "TorkeToolkit v3.3.2 — Software nativo de otimização, instalador inteligente de aplicativos, monitor em tempo real e suite técnica para Windows 10 e 11. Sem assinaturas nem telemetria.",
+        meta_desc: "TorkeToolkit v3.4.0 — Software nativo de otimização, instalador inteligente de aplicativos, monitor em tempo real e suite técnica para Windows 10 e 11. Sem assinaturas nem telemetria.",
         
         // Navbar
         nav_features: "Recursos",
@@ -379,7 +379,7 @@ const I18N_DATA = {
         nav_download_btn: "Baixar",
 
         // Hero
-        hero_badge: "TorkeToolkit v3.3.2 Oficial",
+        hero_badge: "TorkeToolkit v3.4.0 Oficial",
         hero_title_html: "A Suite Definitiva de <span class=\"gradient-text\">Desempenho, Manutenção</span> e Oficina para Windows",
         hero_sub: "Software nativo em C# (.NET 10) que otimiza a latência do sistema, instala aplicativos sem anúncios, diagnostica hardware em tempo real e gera relatórios técnicos em PDF. Zero telemetria. Sem assinaturas mensais.",
         hero_btn_installer: "Baixar Instalador (.exe)",
@@ -453,10 +453,10 @@ const I18N_DATA = {
         dl_c1_f2: "Atalhos no Menu Iniciar e Área de Trabalho",
         dl_c1_f3: "Desinstalador limpo integrado",
         dl_c1_f4: "Atualização automática assistida",
-        dl_c1_btn: "Baixar Instalador (v3.3.2)",
+        dl_c1_btn: "Baixar Instalador (v3.4.0)",
 
         dl_c2_title: "Edição Portátil",
-        dl_c2_sub: "Sem Instalação · Standalone / ZIP (~60 MB)",
+        dl_c2_sub: "Sem Instalação · Standalone (.EXE ~148 MB)",
         dl_c2_desc: "Ideal para técnicos, atendimento a domicílio ou uso rápido. Extraia e execute direto em qualquer PC ou pendrive USB sem alterar o registro.",
         dl_c2_f1: "Não requer instalação no sistema",
         dl_c2_f2: "100% Autocontido (.NET 10 integrado)",
@@ -488,7 +488,7 @@ const I18N_DATA = {
         p2_f2_html: "<strong>Tudo do Nível 1</strong> incluído",
         p2_f3_html: "Perfis <strong>Gaming (FPS Boost)</strong> e Extremo",
         p2_f4: "Controle Defender, Windows Update e BCD",
-        p2_f5: "Desinstalador de Bloatware Windows 10/11",
+        p2_f5: "Debloater 43 Apps Win10/11 + Reinstalación Store",
         p2_f6: "Otimizador de Rede, Winsock e DNS Jumper",
         p2_btn: "Adquirir Nível 2",
 

@@ -1,5 +1,29 @@
 # TorkeToolkit — Historial de Actualizaciones (Changelog)
 
+## v3.4.0 (Gestor de Discos y Particiones, Reductor Profundo Windows, PostInstall CLIENTE Personalizable, Debloater 43 Apps y Estabilidad)
+
+### Novedades Principales
+- **Gestor de Discos y Particiones Nativo (`DiskPartitionManagerWindow` / `DiskPartitionManagerService`):**
+  - Alternativa integrada estilo MiniTool con protección estricta sobre la partición activa de Windows: formateo (`NTFS` / `exFAT` / `FAT32`, rápido o completo), renombrado de etiquetas, reducir/extender volúmenes, crear/eliminar particiones, asignar/quitar letra, inicializar `GPT`/`MBR`, limpiar discos USB/secundarios, `CHKDSK` y validar/convertir `MBR → GPT` (`mbr2gpt`).
+- **Reductor Profundo de Espacio Windows (`DeepWindowsSpaceReducerService` — Estilo MiniOS sin Reinstalar):**
+  - Reducción profunda en 1-Clic: hibernación OFF, Almacenamiento Reservado OFF, **`DISM /StartComponentCleanup /ResetBase`** (WinSxS), **CompactOS LZX**, purga de drivers OEM antiguos duplicados en `DriverStore`, cachés pesadas (`SoftwareDistribution\Download`, Delivery Optimization, logs CBS/DISM/WER, `$Windows.~BT/~WS`) y diario USN NTFS con conteo real de GB liberados.
+  - Detección previa de estado e interpretación clara de códigos `DISM` (`0x800F0975` / `0x80070032` / `3010`).
+- **PostInstall CLIENTE Personalizable (`ClientPostInstallStore` / `ClientPostInstallEditorWindow`):**
+  - Personaliza las apps del combo 1-Clic (catálogo, *Mis Apps* y OnlyOffice Desktop) con **importar/exportar JSON** y soporte automático **USB Portable Tier 3 (`client-postinstall.json`)**.
+- **Debloater de 43 Apps Windows 10/11 + Reinstalación Robusta de Microsoft Store:**
+  - Catálogo ampliado a **43 apps** (Copilot, Cámara, Reloj, Calculadora, Fotos, Paint/Paint 3D, Notas Rápidas, Grabadora, Nuevo Outlook, Correo y Calendario, OneNote, Teams, Skype, Dev Home, Widgets, Bing, Xbox, etc.) en ventana no-modal con detección real y timeout de 45 s.
+  - Botones de **Desinstalar Microsoft Store** y **Reparar / Reinstalar Microsoft Store** (limpia políticas, restaura 10 servicios, re-registra AppX y ejecuta `wsreset -i`).
+- **Centro de Drivers Mejorado (`DriverCenterService` / `DriverCenterWindow`):**
+  - Detección reforzada de GPUs vía `Win32_PnPEntity` (*3D Video Controller* / *VGA Compatible* sin driver tras formateo) identificando `NVIDIA`, `AMD Radeon` e `Intel Graphics`.
+  - Banner de recomendación oficial + botones **Buscar Drivers de mi PC** y **Buscar en Navegador** por componente.
+
+### Estabilidad, UX y Correcciones
+- **Cola Secuencial y Anti-Congelamiento:** `RunActionAsync` encola acciones con `SemaphoreSlim` sin cancelar tareas activas; `PcMigrationWindow` y `BloatwareRemoverWindow` son no-modales con progreso fluido.
+- **Migración PC → PC:** buffer de 1 MB, velocidad real `MB/s`, % por bytes en vivo y detección ampliada de marcadores (Chrome, Edge, Brave, Vivaldi, Opera/GX, Chromium, Thorium, Arc, Firefox, LibreWolf, Waterfox, Floorp, Zen) con exportación HTML Netscape y restauración directa a perfiles Chromium.
+- **Anclaje en Barra de Tareas y Reinicio Limpio:** `TaskbarPinHelper` (`AppUserModelID` + `IPropertyStore` COM seguro) y protección contra errores `0xe0434352` al reiniciar.
+- **Action Center, Gaming ↔ Batería y Header:** preservación de `WpnService`/`WpnUserService` y Store en `OptimizeExtreme`/MiniOS; exclusión mutua entre modos Gaming y Ahorro de Batería Extremo; corrección de solapamiento del buscador con el badge de actualización.
+- **Instalador, ESO y Herramientas Silenciosas:** corregidos VLC directo, Brave standalone, `OpenEsoAsync` (descarga automática de `eso.exe` desde Sordum), ejecución integrada silenciosa de Winget/Chocolatey/Tracert/Tareas/NetStat y limpieza de heurísticas AV (`-EncodedCommand`, doble compresión).
+
 ## v3.3.2 (Migración PC → PC con AES-256, Centro de Drivers DCH + PnP Nativo, Mis Apps Personalizadas y Correcciones)
 
 ### Novedades Principales
