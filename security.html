@@ -18,8 +18,7 @@
     <meta property="og:url" content="https://torketoolkit.com/security.html">
     <meta property="og:site_name" content="TorkeToolkit">
     <meta property="og:title" content="Security, Profiles &amp; Privacy — TorkeToolkit">
-    <meta property="og:description"
-        content="Official SHA-256 checksums, VirusTotal links, Zero Telemetry network audit, and transparent Windows optimization profiles.">
+    <meta property="og:description" content="Official SHA-256 checksums, VirusTotal links, Zero Telemetry network audit, and transparent Windows optimization profiles.">
     <meta property="og:image" content="https://torketoolkit.com/source/shot-optimization.jpg">
 
     <script type="application/ld+json">
@@ -39,9 +38,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css?v=353">
 </head>
 
@@ -51,8 +48,7 @@
     <div class="container">
         <nav class="navbar">
             <a href="index.html" class="nav-brand">
-                <img src="source/logo-t-transparent.png" alt="TorkeToolkit"
-                    style="width:24px;height:24px;vertical-align:middle;">
+                <img src="source/logo-t-transparent.png" alt="TorkeToolkit" style="width:24px;height:24px;vertical-align:middle;">
                 <span class="brand-text">Torke<span style="color:#60a5fa;">Toolkit</span></span>
             </a>
 
@@ -73,9 +69,7 @@
             <span class="creator-badge">Transparency · Verification · Safety</span>
             <h1>Security, Optimization Profiles &amp; Privacy</h1>
             <p>
-                Every Windows utility should be verifiable before you run it. Below you will find the official SHA-256
-                checksums, VirusTotal links, every network domain TorkeToolkit connects to, and the exact scope of each
-                optimization profile.
+                Every Windows utility should be verifiable before you run it. Below you will find the official SHA-256 checksums, VirusTotal links, every network domain TorkeToolkit connects to, and the exact scope of each optimization profile.
             </p>
         </header>
 
@@ -84,45 +78,32 @@
             <div class="sec-grid">
                 <div class="sec-card">
                     <h2>Official SHA-256 Checksums</h2>
-                    <p>Verify your download locally with PowerShell
-                        (<code>Get-FileHash .\file.exe -Algorithm SHA256</code>) or compare against our GitHub Release
-                        <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases/latest/download/SHA256SUMS.txt"
-                            target="_blank" rel="noopener" style="color:#38bdf8;">SHA256SUMS.txt</a>.</p>
+                    <p>Verify your download locally with PowerShell (<code>Get-FileHash .\file.exe -Algorithm SHA256</code>) or compare against our GitHub Release <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener" style="color:#38bdf8;">SHA256SUMS.txt</a>.</p>
 
                     <strong style="color:#e2e8f0;font-size:0.86rem;">Installer Edition (Setup .exe)</strong>
                     <div class="hash-box">
                         <code>6d5004fa069ad3592a8d5eb1865915a8d0a400b466d7951e6f52ee9795f9cd2c</code>
-                        <button type="button" class="dl-hash-btn"
-                            onclick="copyText('6d5004fa069ad3592a8d5eb1865915a8d0a400b466d7951e6f52ee9795f9cd2c', this)">Copy</button>
+                        <button type="button" class="dl-hash-btn" onclick="copyText('6d5004fa069ad3592a8d5eb1865915a8d0a400b466d7951e6f52ee9795f9cd2c', this)">Copy</button>
                     </div>
-                    <a href="https://www.virustotal.com/gui/file/6d5004fa069ad3592a8d5eb1865915a8d0a400b466d7951e6f52ee9795f9cd2c"
-                        target="_blank" rel="noopener" class="dl-vt-link">Open Setup VirusTotal Report</a>
+                    <a href="https://www.virustotal.com/gui/file/6d5004fa069ad3592a8d5eb1865915a8d0a400b466d7951e6f52ee9795f9cd2c" target="_blank" rel="noopener" class="dl-vt-link">Open Setup VirusTotal Report</a>
 
                     <div style="height:16px;"></div>
 
                     <strong style="color:#e2e8f0;font-size:0.86rem;">Portable Edition (Standalone .exe)</strong>
                     <div class="hash-box">
                         <code>dac63f18797adf6a356e35c0e2398ee55f94b311f1fbb1cf094e8de844b37530</code>
-                        <button type="button" class="dl-hash-btn"
-                            onclick="copyText('dac63f18797adf6a356e35c0e2398ee55f94b311f1fbb1cf094e8de844b37530', this)">Copy</button>
+                        <button type="button" class="dl-hash-btn" onclick="copyText('dac63f18797adf6a356e35c0e2398ee55f94b311f1fbb1cf094e8de844b37530', this)">Copy</button>
                     </div>
-                    <a href="https://www.virustotal.com/gui/file/dac63f18797adf6a356e35c0e2398ee55f94b311f1fbb1cf094e8de844b37530"
-                        target="_blank" rel="noopener" class="dl-vt-link">Open Portable VirusTotal Report</a>
+                    <a href="https://www.virustotal.com/gui/file/dac63f18797adf6a356e35c0e2398ee55f94b311f1fbb1cf094e8de844b37530" target="_blank" rel="noopener" class="dl-vt-link">Open Portable VirusTotal Report</a>
                 </div>
 
                 <div class="sec-card">
                     <h2>Windows SmartScreen &amp; False Positives</h2>
                     <p>
-                        TorkeToolkit is independently developed and compiled as a native C# (.NET 10) self-contained x64
-                        binary. Because it does not yet use a paid enterprise EV code-signing certificate, Windows
-                        Defender SmartScreen may display an <em>"Unknown publisher"</em> warning on newly released
-                        builds until reputation builds up.
+                        TorkeToolkit is independently developed and compiled as a native C# (.NET 10) self-contained x64 binary. Because it does not yet use a paid enterprise EV code-signing certificate, Windows Defender SmartScreen may display an <em>"Unknown publisher"</em> warning on newly released builds until reputation builds up.
                     </p>
                     <p style="margin-top:10px;">
-                        Similarly, 1–3 minor heuristic antivirus engines on VirusTotal occasionally flag unsigned .NET
-                        single-file executables or system-tuning utilities (such as registry/BCD/service tools) as
-                        generic heuristics. Every release is submitted directly to Microsoft Security Intelligence and
-                        published with verifiable SHA-256 hashes.
+                        Similarly, 1–3 minor heuristic antivirus engines on VirusTotal occasionally flag unsigned .NET single-file executables or system-tuning utilities (such as registry/BCD/service tools) as generic heuristics. Every release is submitted directly to Microsoft Security Intelligence and published with verifiable SHA-256 hashes.
                     </p>
                 </div>
             </div>
@@ -133,9 +114,7 @@
             <div class="sec-card">
                 <h2>Zero Telemetry — Exact Network Endpoints</h2>
                 <p>
-                    TorkeToolkit never collects analytics, usage telemetry, hardware fingerprints for tracking, or
-                    advertising identifiers. IT technicians are welcome to inspect traffic using Wireshark, GlassWire,
-                    or Fiddler. The application only contacts these official domains when triggered:
+                    TorkeToolkit never collects analytics, usage telemetry, hardware fingerprints for tracking, or advertising identifiers. IT technicians are welcome to inspect traffic using Wireshark, GlassWire, or Fiddler. The application only contacts these official domains when triggered:
                 </p>
                 <div style="overflow-x:auto;">
                     <table class="sec-table">
@@ -149,29 +128,24 @@
                         <tbody>
                             <tr>
                                 <td><code>api.github.com</code> / <code>github.com</code></td>
-                                <td>Check for official updates and download release binaries from
-                                    <code>OptiRoder/TorkeToolkit-Suite</code>.</td>
+                                <td>Check for official updates and download release binaries from <code>OptiRoder/TorkeToolkit-Suite</code>.</td>
                                 <td>On startup update check or manual update.</td>
                             </tr>
                             <tr>
                                 <td><code>payhip.com</code></td>
-                                <td>Verify commercial license keys via Payhip API v2
-                                    (<code>/api/v2/license/verify</code> &amp; <code>/usage</code>).</td>
+                                <td>Verify commercial license keys via Payhip API v2 (<code>/api/v2/license/verify</code> &amp; <code>/usage</code>).</td>
                                 <td>Only when activating a Payhip license key.</td>
                             </tr>
                             <tr>
                                 <td><code>torketoolkit.com</code></td>
-                                <td>Official documentation links and PowerShell bootstrapper (<code>toolkit.ps1</code>).
-                                </td>
+                                <td>Official documentation links and PowerShell bootstrapper (<code>toolkit.ps1</code>).</td>
                                 <td>Only when opened by the user or running the PS1 script.</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <p style="margin-top:12px;font-size:0.84rem;">
-                    <em>Note: Optional user-initiated modules (such as the Official App Installer or Driver Center)
-                        connect directly to the official vendor CDNs you choose (e.g., Microsoft Update Catalog, NVIDIA,
-                        Winget/GitHub).</em>
+                    <em>Note: Optional user-initiated modules (such as the Official App Installer or Driver Center) connect directly to the official vendor CDNs you choose (e.g., Microsoft Update Catalog, NVIDIA, Winget/GitHub).</em>
                 </p>
             </div>
         </section>
@@ -181,11 +155,7 @@
             <div class="sec-card">
                 <h2>What Each Optimization Profile Changes &amp; 1-Click Rollback</h2>
                 <p>
-                    Click any profile below to expand the <strong>complete technical list</strong> of every Windows
-                    service, registry key, BCD boot flag, and power setting TorkeToolkit modifies or disables. Before
-                    applying any profile, TorkeToolkit automatically creates a <strong>Windows System Restore
-                        Point</strong> and exports a <strong>local Registry &amp; Service Snapshot</strong> for 1-click
-                    rollback.
+                    Click any profile below to expand the <strong>complete technical list</strong> of every Windows service, registry key, BCD boot flag, and power setting TorkeToolkit modifies or disables. Before applying any profile, TorkeToolkit automatically creates a <strong>Windows System Restore Point</strong> and exports a <strong>local Registry &amp; Service Snapshot</strong> for 1-click rollback.
                 </p>
 
                 <div class="profile-accordion-list">
@@ -195,33 +165,25 @@
                             <div class="profile-summary-left">
                                 <span class="profile-tag safe">Level 1 · Minimal</span>
                                 <span class="profile-summary-title">Minimal Optimization</span>
-                                <span class="profile-summary-sub">Timers, hibernation, event logs, telemetry &amp; input
-                                    response</span>
+                                <span class="profile-summary-sub">Timers, hibernation, event logs, telemetry &amp; input response</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
                         <div class="profile-body">
                             <h4>Boot &amp; Power Commands</h4>
                             <ul>
-                                <li><code>bcdedit /set useplatformtick yes</code> and
-                                    <code>bcdedit /set disabledynamictick yes</code> (stable frame-time timers).</li>
-                                <li><code>powercfg -h off</code> (disables hibernation to reclaim
-                                    <code>hiberfil.sys</code> disk space and reduce SSD writes).</li>
+                                <li><code>bcdedit /set useplatformtick yes</code> and <code>bcdedit /set disabledynamictick yes</code> (stable frame-time timers).</li>
+                                <li><code>powercfg -h off</code> (disables hibernation to reclaim <code>hiberfil.sys</code> disk space and reduce SSD writes).</li>
                             </ul>
                             <h4>Event Logs &amp; UI Responsiveness</h4>
                             <ul>
-                                <li>Disables high-overhead Windows event logging channels via
-                                    <code>wevtutil sl Application /e:false</code>, <code>Security /e:false</code>, and
-                                    <code>System /e:false</code>.</li>
-                                <li>Faster shutdown &amp; keyboard response: <code>WaitToKillAppTimeout = 2000</code>,
-                                    <code>AutoEndTasks = 1</code>, <code>KeyboardDelay = 0</code>,
-                                    <code>KeyboardSpeed = 31</code>.</li>
+                                <li>Disables high-overhead Windows event logging channels via <code>wevtutil sl Application /e:false</code>, <code>Security /e:false</code>, and <code>System /e:false</code>.</li>
+                                <li>Faster shutdown &amp; keyboard response: <code>WaitToKillAppTimeout = 2000</code>, <code>AutoEndTasks = 1</code>, <code>KeyboardDelay = 0</code>, <code>KeyboardSpeed = 31</code>.</li>
                             </ul>
                             <h4>Registry Tweaks Applied</h4>
                             <ul>
                                 <li>Disables background UWP apps &amp; Windows telemetry policies.</li>
-                                <li>Enables Fast Startup and applies base Intel &amp; NVIDIA graphics registry
-                                    optimizations.</li>
+                                <li>Enables Fast Startup and applies base Intel &amp; NVIDIA graphics registry optimizations.</li>
                             </ul>
                             <h4>Services Disabled</h4>
                             <ul>
@@ -236,8 +198,7 @@
                             <div class="profile-summary-left">
                                 <span class="profile-tag safe">Level 2 · Safe</span>
                                 <span class="profile-summary-title">Safe Optimization</span>
-                                <span class="profile-summary-sub">Everything in Minimal + 7 safe background services,
-                                    Game DVR &amp; NTFS</span>
+                                <span class="profile-summary-sub">Everything in Minimal + 7 safe background services, Game DVR &amp; NTFS</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
@@ -248,27 +209,17 @@
                             </ul>
                             <h4>Services Disabled (7 + TokenBroker)</h4>
                             <div class="svc-chips">
-                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span
-                                    class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span
-                                    class="svc-chip">RemoteRegistry</span><span
-                                    class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span
-                                    class="svc-chip">TokenBroker (Start=4)</span>
+                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span class="svc-chip">TokenBroker (Start=4)</span>
                             </div>
                             <h4>Registry &amp; System Tweaks</h4>
                             <ul>
-                                <li>Disables Game DVR background capture, Cortana, bloatware/ads suggestions, and
-                                    Windows Network Throttling (Action Center remains enabled).</li>
-                                <li>Optimizes system/UI responsiveness, mouse &amp; keyboard input queues, Power
-                                    Throttling OFF, NTFS cache, RAM memory management, Graphics Priority, and disables
-                                    <code>LargeSystemCache</code> &amp; Windows Tracing.</li>
-                                <li>Disables <code>SettingSync</code> for <code>AppSync</code>,
-                                    <code>BrowserSettings</code>, and <code>Credentials</code>; sets Explorer
-                                    <code>SmartScreenEnabled = Off</code>.</li>
+                                <li>Disables Game DVR background capture, Cortana, bloatware/ads suggestions, and Windows Network Throttling (Action Center remains enabled).</li>
+                                <li>Optimizes system/UI responsiveness, mouse &amp; keyboard input queues, Power Throttling OFF, NTFS cache, RAM memory management, Graphics Priority, and disables <code>LargeSystemCache</code> &amp; Windows Tracing.</li>
+                                <li>Disables <code>SettingSync</code> for <code>AppSync</code>, <code>BrowserSettings</code>, and <code>Credentials</code>; sets Explorer <code>SmartScreenEnabled = Off</code>.</li>
                             </ul>
                             <h4>Preserved</h4>
                             <ul>
-                                <li>Microsoft Store, Winget, Windows Update, Windows Defender, Wi-Fi, Bluetooth, and
-                                    Printing stay fully active.</li>
+                                <li>Microsoft Store, Winget, Windows Update, Windows Defender, Wi-Fi, Bluetooth, and Printing stay fully active.</li>
                             </ul>
                         </div>
                     </details>
@@ -279,8 +230,7 @@
                             <div class="profile-summary-left">
                                 <span class="profile-tag mid">Level 3 · Recommended</span>
                                 <span class="profile-summary-title">Recommended Optimization</span>
-                                <span class="profile-summary-sub">Safe Core + HAGS, MMCSS Gaming, Delivery Optimization,
-                                    Cortana &amp; Location off</span>
+                                <span class="profile-summary-sub">Safe Core + HAGS, MMCSS Gaming, Delivery Optimization, Cortana &amp; Location off</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
@@ -291,42 +241,20 @@
                             </ul>
                             <h4>Services Disabled (16)</h4>
                             <div class="svc-chips">
-                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span
-                                    class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span
-                                    class="svc-chip">RemoteRegistry</span><span
-                                    class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span
-                                    class="svc-chip">UmRdpService</span><span class="svc-chip">RasMan</span><span
-                                    class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span
-                                    class="svc-chip">RpcLocator</span><span class="svc-chip">WdiServiceHost</span><span
-                                    class="svc-chip">WdiSystemHost</span><span class="svc-chip">DoSvc</span><span
-                                    class="svc-chip">lfsvc</span>
+                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span class="svc-chip">UmRdpService</span><span class="svc-chip">RasMan</span><span class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span class="svc-chip">RpcLocator</span><span class="svc-chip">WdiServiceHost</span><span class="svc-chip">WdiSystemHost</span><span class="svc-chip">DoSvc</span><span class="svc-chip">lfsvc</span>
                             </div>
                             <h4>Privacy, Search &amp; Cloud Bloat</h4>
                             <ul>
-                                <li>Disables automatic Microsoft consumer bloatware
-                                    (<code>DisableWindowsConsumerFeatures = 1</code>) while preserving Microsoft Store
-                                    &amp; Winget.</li>
-                                <li>Disables Windows Update P2P Delivery Optimization (<code>DODownloadMode = 0</code>,
-                                    <code>DoSvc</code> disabled).</li>
-                                <li>Disables Location &amp; Sensors policies (<code>DisableLocation = 1</code>,
-                                    <code>DisableSensors = 1</code>, <code>lfsvc</code> disabled).</li>
-                                <li>Disables Cortana, Bing Web Search in Start Menu, Search history, Advertising ID,
-                                    SIUF feedback prompts, Media Player tracking, and Start document tracking.</li>
+                                <li>Disables automatic Microsoft consumer bloatware (<code>DisableWindowsConsumerFeatures = 1</code>) while preserving Microsoft Store &amp; Winget.</li>
+                                <li>Disables Windows Update P2P Delivery Optimization (<code>DODownloadMode = 0</code>, <code>DoSvc</code> disabled).</li>
+                                <li>Disables Location &amp; Sensors policies (<code>DisableLocation = 1</code>, <code>DisableSensors = 1</code>, <code>lfsvc</code> disabled).</li>
+                                <li>Disables Cortana, Bing Web Search in Start Menu, Search history, Advertising ID, SIUF feedback prompts, Media Player tracking, and Start document tracking.</li>
                             </ul>
                             <h4>CPU, GPU &amp; Kernel RAM Priorities</h4>
                             <ul>
-                                <li>IFEO interactive shell priority: <code>CpuPriorityClass = 3</code> (High) for
-                                    <code>explorer.exe</code>, <code>ShellExperienceHost.exe</code>,
-                                    <code>cmd.exe</code>; <code>CpuPriorityClass = 1</code> (Idle) for
-                                    <code>MsMpEng.exe</code>.</li>
-                                <li>MMCSS <code>Tasks\Games</code>: <code>GPU Priority = 8</code>,
-                                    <code>Priority = 6</code>, <code>Scheduling Category = High</code>,
-                                    <code>SFIO Priority = High</code>, <code>Clock Rate = 10000</code>,
-                                    <code>Background Only = False</code>.</li>
-                                <li>Enables HAGS (<code>HwSchMode = 2</code>), prevents Windows Update from overwriting
-                                    GPU drivers (<code>ExcludeWUDriversInQualityUpdate = 1</code>), enables
-                                    <code>DisablePagingExecutive</code> (keeps kernel/drivers in RAM), and disables
-                                    advanced telemetry.</li>
+                                <li>IFEO interactive shell priority: <code>CpuPriorityClass = 3</code> (High) for <code>explorer.exe</code>, <code>ShellExperienceHost.exe</code>, <code>cmd.exe</code>; <code>CpuPriorityClass = 1</code> (Idle) for <code>MsMpEng.exe</code>.</li>
+                                <li>MMCSS <code>Tasks\Games</code>: <code>GPU Priority = 8</code>, <code>Priority = 6</code>, <code>Scheduling Category = High</code>, <code>SFIO Priority = High</code>, <code>Clock Rate = 10000</code>, <code>Background Only = False</code>.</li>
+                                <li>Enables HAGS (<code>HwSchMode = 2</code>), prevents Windows Update from overwriting GPU drivers (<code>ExcludeWUDriversInQualityUpdate = 1</code>), enables <code>DisablePagingExecutive</code> (keeps kernel/drivers in RAM), and disables advanced telemetry.</li>
                             </ul>
                         </div>
                     </details>
@@ -337,59 +265,28 @@
                             <div class="profile-summary-left">
                                 <span class="profile-tag game">Level 4 · Gaming</span>
                                 <span class="profile-summary-title">Gaming Pro Optimization</span>
-                                <span class="profile-summary-sub">Safe + Sustained CPU Boost, OneDrive removal, visual
-                                    effects, Xbox &amp; 36+ background services</span>
+                                <span class="profile-summary-sub">Safe + Sustained CPU Boost, OneDrive removal, visual effects, Xbox &amp; 36+ background services</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
                         <div class="profile-body">
                             <h4>Includes</h4>
                             <ul>
-                                <li>Everything in <strong>Safe</strong> + all <strong>Tier 2 Power User /
-                                        Gaming</strong> tweaks (HAGS, MMCSS Gaming, Kernel RAM, interactive CPU
-                                    priority, Cortana/Web Search off, Delivery Optimization off).</li>
+                                <li>Everything in <strong>Safe</strong> + all <strong>Tier 2 Power User / Gaming</strong> tweaks (HAGS, MMCSS Gaming, Kernel RAM, interactive CPU priority, Cortana/Web Search off, Delivery Optimization off).</li>
                             </ul>
                             <h4>Gaming, CPU Boost &amp; Visual Tweaks</h4>
                             <ul>
-                                <li>Enables <strong>Sustained CPU Boost</strong> (<code>EPP 0%</code> on AC, aggressive
-                                    Turbo Boost on AC, Core Unparking on AC, Power Throttling OFF).</li>
-                                <li>Disables Windows visual animations &amp; transparency, Game Bar, Xbox background
-                                    software, UAC prompts, and applies CPU gaming priority &amp; mitigation tweaks.</li>
-                                <li>Disables SmartScreen (<code>EnableSmartScreen = 0</code>), Biometrics
-                                    (<code>WbioSrvc</code>), Location/Sensors (<code>lfsvc</code>),
-                                    <code>AllowTelemetry = 0</code>, and <code>SQMLogger = 0</code>.</li>
+                                <li>Enables <strong>Sustained CPU Boost</strong> (<code>EPP 0%</code> on AC, aggressive Turbo Boost on AC, Core Unparking on AC, Power Throttling OFF).</li>
+                                <li>Disables Windows visual animations &amp; transparency, Game Bar, Xbox background software, UAC prompts, and applies CPU gaming priority &amp; mitigation tweaks.</li>
+                                <li>Disables SmartScreen (<code>EnableSmartScreen = 0</code>), Biometrics (<code>WbioSrvc</code>), Location/Sensors (<code>lfsvc</code>), <code>AllowTelemetry = 0</code>, and <code>SQMLogger = 0</code>.</li>
                             </ul>
                             <h4>OneDrive Removal</h4>
                             <ul>
-                                <li>Stops and uninstalls OneDrive via <code>OneDriveSetup.exe /uninstall</code>, removes
-                                    its Explorer sidebar CLSID, and disables OneDrive sync policies.</li>
+                                <li>Stops and uninstalls OneDrive via <code>OneDriveSetup.exe /uninstall</code>, removes its Explorer sidebar CLSID, and disables OneDrive sync policies.</li>
                             </ul>
                             <h4>Additional Services Disabled (41 — VPN <code>RasMan</code> preserved)</h4>
                             <div class="svc-chips">
-                                <span class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span
-                                    class="svc-chip">UmRdpService</span><span
-                                    class="svc-chip">RemoteRegistry</span><span class="svc-chip">RpcLocator</span><span
-                                    class="svc-chip">WbioSrvc</span><span class="svc-chip">lfsvc</span><span
-                                    class="svc-chip">DoSvc</span><span class="svc-chip">WdiServiceHost</span><span
-                                    class="svc-chip">WdiSystemHost</span><span class="svc-chip">SysMain</span><span
-                                    class="svc-chip">TapiSrv</span><span class="svc-chip">WpcMonSvc</span><span
-                                    class="svc-chip">SEMgrSvc</span><span class="svc-chip">PNRPsvc</span><span
-                                    class="svc-chip">WEPHOSTSVC</span><span class="svc-chip">p2psvc</span><span
-                                    class="svc-chip">p2pimsvc</span><span class="svc-chip">Wecsvc</span><span
-                                    class="svc-chip">SensorDataService</span><span class="svc-chip">SensrSvc</span><span
-                                    class="svc-chip">perceptionsimulation</span><span
-                                    class="svc-chip">StiSvc</span><span class="svc-chip">OneSyncSvc</span><span
-                                    class="svc-chip">WMPNetworkSvc</span><span class="svc-chip">autotimesvc</span><span
-                                    class="svc-chip">edgeupdate</span><span class="svc-chip">edgeupdatem</span><span
-                                    class="svc-chip">MicrosoftEdgeElevationService</span><span
-                                    class="svc-chip">ALG</span><span class="svc-chip">QWAVE</span><span
-                                    class="svc-chip">IpxlatCfgSvc</span><span class="svc-chip">MapsBroker</span><span
-                                    class="svc-chip">SensorService</span><span class="svc-chip">svsvc</span><span
-                                    class="svc-chip">MSiSCSI</span><span class="svc-chip">Netlogon</span><span
-                                    class="svc-chip">CscService</span><span class="svc-chip">tzautoupdate</span><span
-                                    class="svc-chip">NfsClnt</span><span class="svc-chip">wisvc</span><span
-                                    class="svc-chip">VaultSvc</span><span class="svc-chip">SharedRealitySvc</span><span
-                                    class="svc-chip">lltdsvc</span><span class="svc-chip">TrkWks</span>
+                                <span class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span class="svc-chip">UmRdpService</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RpcLocator</span><span class="svc-chip">WbioSrvc</span><span class="svc-chip">lfsvc</span><span class="svc-chip">DoSvc</span><span class="svc-chip">WdiServiceHost</span><span class="svc-chip">WdiSystemHost</span><span class="svc-chip">SysMain</span><span class="svc-chip">TapiSrv</span><span class="svc-chip">WpcMonSvc</span><span class="svc-chip">SEMgrSvc</span><span class="svc-chip">PNRPsvc</span><span class="svc-chip">WEPHOSTSVC</span><span class="svc-chip">p2psvc</span><span class="svc-chip">p2pimsvc</span><span class="svc-chip">Wecsvc</span><span class="svc-chip">SensorDataService</span><span class="svc-chip">SensrSvc</span><span class="svc-chip">perceptionsimulation</span><span class="svc-chip">StiSvc</span><span class="svc-chip">OneSyncSvc</span><span class="svc-chip">WMPNetworkSvc</span><span class="svc-chip">autotimesvc</span><span class="svc-chip">edgeupdate</span><span class="svc-chip">edgeupdatem</span><span class="svc-chip">MicrosoftEdgeElevationService</span><span class="svc-chip">ALG</span><span class="svc-chip">QWAVE</span><span class="svc-chip">IpxlatCfgSvc</span><span class="svc-chip">MapsBroker</span><span class="svc-chip">SensorService</span><span class="svc-chip">svsvc</span><span class="svc-chip">MSiSCSI</span><span class="svc-chip">Netlogon</span><span class="svc-chip">CscService</span><span class="svc-chip">tzautoupdate</span><span class="svc-chip">NfsClnt</span><span class="svc-chip">wisvc</span><span class="svc-chip">VaultSvc</span><span class="svc-chip">SharedRealitySvc</span><span class="svc-chip">lltdsvc</span><span class="svc-chip">TrkWks</span>
                             </div>
                         </div>
                     </details>
@@ -399,10 +296,8 @@
                         <summary>
                             <div class="profile-summary-left">
                                 <span class="profile-tag ext">Level 5 · Extreme</span>
-                                <span class="profile-summary-title">Extreme Optimization (Dedicated Gaming / Benchmark /
-                                    Workshop)</span>
-                                <span class="profile-summary-sub">Gaming + Windows Update, Defender, Xbox, Bluetooth,
-                                    Hyper-V, Search &amp; full telemetry off</span>
+                                <span class="profile-summary-title">Extreme Optimization (Dedicated Gaming / Benchmark / Workshop)</span>
+                                <span class="profile-summary-sub">Gaming + Windows Update, Defender, Xbox, Bluetooth, Hyper-V, Search &amp; full telemetry off</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
@@ -413,43 +308,18 @@
                             </ul>
                             <h4>Full Telemetry, Mitigations &amp; Auto-Maintenance</h4>
                             <ul>
-                                <li>Disables <code>DiagTrack</code>, <code>diagsvc</code>, <code>DPS</code>,
-                                    <code>TroubleshootingSvc</code>, <code>DsSvc</code>, <code>GpuEnergyDrv</code>,
-                                    <code>AutoLogger-Diagtrack-Listener</code>, CEIP (<code>CEIPEnable = 0</code>), File
-                                    History, Automatic Maintenance, and AppCompat PCA (<code>PcaSvc</code>,
-                                    <code>DisablePCA = 1</code>, <code>DisableInventory = 1</code>).</li>
-                                <li>Disables CPU Spectre/Meltdown mitigations (<code>FeatureSettings = 1</code>,
-                                    <code>FeatureSettingsOverride = 3</code>,
-                                    <code>FeatureSettingsOverrideMask = 3</code>) for maximum raw CPU throughput.</li>
-                                <li>Disables all 10 Windows <code>SettingSync</code> groups + policies and disables
-                                    implicit ink/handwriting telemetry.</li>
+                                <li>Disables <code>DiagTrack</code>, <code>diagsvc</code>, <code>DPS</code>, <code>TroubleshootingSvc</code>, <code>DsSvc</code>, <code>GpuEnergyDrv</code>, <code>AutoLogger-Diagtrack-Listener</code>, CEIP (<code>CEIPEnable = 0</code>), File History, Automatic Maintenance, and AppCompat PCA (<code>PcaSvc</code>, <code>DisablePCA = 1</code>, <code>DisableInventory = 1</code>).</li>
+                                <li>Disables CPU Spectre/Meltdown mitigations (<code>FeatureSettings = 1</code>, <code>FeatureSettingsOverride = 3</code>, <code>FeatureSettingsOverrideMask = 3</code>) for maximum raw CPU throughput.</li>
+                                <li>Disables all 10 Windows <code>SettingSync</code> groups + policies and disables implicit ink/handwriting telemetry.</li>
                             </ul>
                             <h4>Major Subsystems Disabled (All Reversible)</h4>
                             <ul>
-                                <li><strong>Windows Update:</strong> <code>wuauserv</code>, <code>WaaSMedicSvc</code>,
-                                    <code>PeerDistSvc</code>, <code>UsoSvc</code>, <code>DoSvc</code>,
-                                    <code>BITS</code>.</li>
-                                <li><strong>Windows Defender:</strong> <code>WinDefend</code>, <code>WdNisSvc</code>,
-                                    <code>Sense</code>, <code>SecurityHealthService</code>.</li>
-                                <li><strong>Xbox:</strong> <code>XboxNetApiSvc</code>, <code>XblGameSave</code>,
-                                    <code>XblAuthManager</code>, <code>xbgm</code>, <code>XboxGipSvc</code>.</li>
-                                <li><strong>Bluetooth:</strong> <code>BTAGService</code>, <code>bthserv</code>,
-                                    <code>BthAvctpSvc</code>, <code>NaturalAuthentication</code>,
-                                    <code>BluetoothUserService</code>.</li>
-                                <li><strong>Hyper-V &amp; SmartCard:</strong> <code>HvHost</code>, <code>vmic*</code> (8
-                                    guest services), <code>SCardSvr</code>, <code>ScDeviceEnum</code>,
-                                    <code>SCPolicySvc</code>, <code>CertPropSvc</code>.</li>
-                                <li><strong>Search, Indexing &amp; Other Services:</strong> <code>WSearch</code>,
-                                    <code>Themes</code>, <code>WerSvc</code>, <code>BDESVC</code>,
-                                    <code>defragsvc</code>, <code>W32Time</code>, <code>WinRM</code>,
-                                    <code>ssh-agent</code>, <code>DisplayEnhancementService</code>,
-                                    <code>dmwappushservice</code>, plus 12 per-user background services
-                                    (<code>CDPUserSvc</code>, <code>CaptureService</code>,
-                                    <code>ConsentUxUserSvc</code>, <code>PimIndexMaintenanceSvc</code>,
-                                    <code>DevicePickerUserSvc</code>, <code>DevicesFlowUserSvc</code>,
-                                    <code>BcastDVRUserService</code>, <code>MessagingService</code>,
-                                    <code>OneSyncSvc</code>, <code>UserDataSvc</code>, <code>UnistoreSvc</code>,
-                                    <code>BluetoothUserService</code>).</li>
+                                <li><strong>Windows Update:</strong> <code>wuauserv</code>, <code>WaaSMedicSvc</code>, <code>PeerDistSvc</code>, <code>UsoSvc</code>, <code>DoSvc</code>, <code>BITS</code>.</li>
+                                <li><strong>Windows Defender:</strong> <code>WinDefend</code>, <code>WdNisSvc</code>, <code>Sense</code>, <code>SecurityHealthService</code>.</li>
+                                <li><strong>Xbox:</strong> <code>XboxNetApiSvc</code>, <code>XblGameSave</code>, <code>XblAuthManager</code>, <code>xbgm</code>, <code>XboxGipSvc</code>.</li>
+                                <li><strong>Bluetooth:</strong> <code>BTAGService</code>, <code>bthserv</code>, <code>BthAvctpSvc</code>, <code>NaturalAuthentication</code>, <code>BluetoothUserService</code>.</li>
+                                <li><strong>Hyper-V &amp; SmartCard:</strong> <code>HvHost</code>, <code>vmic*</code> (8 guest services), <code>SCardSvr</code>, <code>ScDeviceEnum</code>, <code>SCPolicySvc</code>, <code>CertPropSvc</code>.</li>
+                                <li><strong>Search, Indexing &amp; Other Services:</strong> <code>WSearch</code>, <code>Themes</code>, <code>WerSvc</code>, <code>BDESVC</code>, <code>defragsvc</code>, <code>W32Time</code>, <code>WinRM</code>, <code>ssh-agent</code>, <code>DisplayEnhancementService</code>, <code>dmwappushservice</code>, plus 12 per-user background services (<code>CDPUserSvc</code>, <code>CaptureService</code>, <code>ConsentUxUserSvc</code>, <code>PimIndexMaintenanceSvc</code>, <code>DevicePickerUserSvc</code>, <code>DevicesFlowUserSvc</code>, <code>BcastDVRUserService</code>, <code>MessagingService</code>, <code>OneSyncSvc</code>, <code>UserDataSvc</code>, <code>UnistoreSvc</code>, <code>BluetoothUserService</code>).</li>
                             </ul>
                         </div>
                     </details>
@@ -459,36 +329,23 @@
                         <summary>
                             <div class="profile-summary-left">
                                 <span class="profile-tag safe">Safety Guard</span>
-                                <span class="profile-summary-title">Always Protected Components &amp; 1-Click
-                                    Rollback</span>
-                                <span class="profile-summary-sub">What TorkeToolkit never breaks and how full
-                                    restoration works</span>
+                                <span class="profile-summary-title">Always Protected Components &amp; 1-Click Rollback</span>
+                                <span class="profile-summary-sub">What TorkeToolkit never breaks and how full restoration works</span>
                             </div>
                             <span class="profile-chevron">Expand details ▾</span>
                         </summary>
                         <div class="profile-body">
                             <h4>Always Protected (Never Disabled)</h4>
                             <ul>
-                                <li><strong>Text Input &amp; Search Typing:</strong> <code>ctfmon.exe</code>,
-                                    <code>TextInputManagementService</code>, <code>TabletInputService</code>,
-                                    <code>MsKeyboardFilter</code>.</li>
-                                <li><strong>Clipboard &amp; Notifications:</strong> <code>cbdhsvc</code> (Clipboard),
-                                    <code>WpnService</code> / <code>WpnUserService</code> (Action Center).</li>
-                                <li><strong>Core Infrastructure &amp; Store/Winget:</strong> <code>Schedule</code> (Task
-                                    Scheduler), <code>TimeBrokerSvc</code>, <code>AppXSvc</code>, <code>CryptSvc</code>,
-                                    <code>ClipSVC</code>, <code>InstallService</code>, <code>LicenseManager</code>,
-                                    <code>wlidsvc</code>, and the full <strong>Wi-Fi / Wireless Radio stack</strong>.
-                                </li>
+                                <li><strong>Text Input &amp; Search Typing:</strong> <code>ctfmon.exe</code>, <code>TextInputManagementService</code>, <code>TabletInputService</code>, <code>MsKeyboardFilter</code>.</li>
+                                <li><strong>Clipboard &amp; Notifications:</strong> <code>cbdhsvc</code> (Clipboard), <code>WpnService</code> / <code>WpnUserService</code> (Action Center).</li>
+                                <li><strong>Core Infrastructure &amp; Store/Winget:</strong> <code>Schedule</code> (Task Scheduler), <code>TimeBrokerSvc</code>, <code>AppXSvc</code>, <code>CryptSvc</code>, <code>ClipSVC</code>, <code>InstallService</code>, <code>LicenseManager</code>, <code>wlidsvc</code>, and the full <strong>Wi-Fi / Wireless Radio stack</strong>.</li>
                             </ul>
                             <h4>How 1-Click Rollback Works</h4>
                             <ul>
-                                <li><strong>Automatic Restore Point:</strong> Created via Windows VSS before applying
-                                    system profiles.</li>
-                                <li><strong>Registry &amp; Service Snapshot:</strong> Saved locally before modifications
-                                    so individual tweaks or full profiles can be reverted cleanly.</li>
-                                <li><strong>Built-In Revert Action:</strong> Deletes custom <code>bcdedit</code> timer
-                                    flags, restores boot timeout, re-enables hibernation (<code>powercfg -h on</code>),
-                                    and restores default Windows service startup states.</li>
+                                <li><strong>Automatic Restore Point:</strong> Created via Windows VSS before applying system profiles.</li>
+                                <li><strong>Registry &amp; Service Snapshot:</strong> Saved locally before modifications so individual tweaks or full profiles can be reverted cleanly.</li>
+                                <li><strong>Built-In Revert Action:</strong> Deletes custom <code>bcdedit</code> timer flags, restores boot timeout, re-enables hibernation (<code>powercfg -h on</code>), and restores default Windows service startup states.</li>
                             </ul>
                         </div>
                     </details>
@@ -502,31 +359,23 @@
                 <div class="sec-card">
                     <h2>Privacy Policy</h2>
                     <ul style="padding-left:18px;margin:8px 0 0;">
-                        <li><strong>Zero Telemetry:</strong> TorkeToolkit does not send diagnostic metrics, crash dumps,
-                            or personal files to any remote server.</li>
-                        <li><strong>Local-Only Data:</strong> Hardware audits, PDF diagnostic reports, rollback
-                            snapshots, and encrypted license files (<code>license.dat</code> /
-                            <code>license_portable.dat</code>) stay strictly on your machine or USB drive.</li>
-                        <li><strong>Payments &amp; Licensing:</strong> Purchases are processed securely by Payhip.
-                            TorkeToolkit never sees or stores your payment card details.</li>
+                        <li><strong>Zero Telemetry:</strong> TorkeToolkit does not send diagnostic metrics, crash dumps, or personal files to any remote server.</li>
+                        <li><strong>Local-Only Data:</strong> Hardware audits, PDF diagnostic reports, rollback snapshots, and encrypted license files (<code>license.dat</code> / <code>license_portable.dat</code>) stay strictly on your machine or USB drive.</li>
+                        <li><strong>Payments &amp; Licensing:</strong> Purchases are processed securely by Payhip. TorkeToolkit never sees or stores your payment card details.</li>
                     </ul>
                 </div>
 
                 <div class="sec-card">
                     <h2>About the Creator</h2>
                     <p>
-                        TorkeToolkit is created and maintained by <strong>Roder (OptiRoder / Torke Precision
-                            Studio)</strong>, an independent Windows developer focused on clean C# (.NET 10) system
-                        utilities, hardware diagnostics, and practical tools for PC repair workshops.
+                        TorkeToolkit is created and maintained by <strong>Roder (OptiRoder / Torke Precision Studio)</strong>, an independent Windows developer focused on clean C# (.NET 10) system utilities, hardware diagnostics, and practical tools for PC repair workshops.
                     </p>
                     <p style="margin-top:10px;">
                         Have a security question, bug report, or workshop inquiry? Reach out directly:
                     </p>
                     <div class="creator-links" style="margin-top:14px;">
-                        <a href="mailto:optiroder@gmail.com?subject=TorkeToolkit%20Security%20%2F%20Support"
-                            class="btn-trust-outline">optiroder@gmail.com</a>
-                        <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/issues" target="_blank" rel="noopener"
-                            class="btn-trust-outline">GitHub Issues</a>
+                        <a href="mailto:optiroder@gmail.com?subject=TorkeToolkit%20Security%20%2F%20Support" class="btn-trust-outline">optiroder@gmail.com</a>
+                        <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/issues" target="_blank" rel="noopener" class="btn-trust-outline">GitHub Issues</a>
                         <a href="index.html" class="btn-trust-outline">Back to Home</a>
                     </div>
                 </div>
@@ -535,13 +384,11 @@
 
         <footer class="footer">
             <div class="footer-top">
-                <div><strong style="color:#fff;">TorkeToolkit</strong> — Transparent Windows Engineering by
-                    <strong>RODER</strong></div>
+                <div><strong style="color:#fff;">TorkeToolkit</strong> — Transparent Windows Engineering by <strong>RODER</strong></div>
                 <div class="footer-links">
                     <a href="index.html">Home</a>
                     <a href="index.html#descargas">Downloads</a>
-                    <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases" target="_blank"
-                        rel="noopener">Releases</a>
+                    <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases" target="_blank" rel="noopener">Releases</a>
                     <a href="mailto:optiroder@gmail.com">Contact</a>
                 </div>
             </div>
