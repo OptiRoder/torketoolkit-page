@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security, Profiles &amp; Privacy — TorkeToolkit</title>
+    <link rel="icon" type="image/x-icon" href="source/icon.ico">
+    <link rel="icon" type="image/png" href="source/logo.png">
+    <meta name="theme-color" content="#07070d">
+    <meta name="author" content="RODER">
+    <meta name="description"
+        content="Verify TorkeToolkit SHA-256 checksums, VirusTotal reports, exact Zero Telemetry network endpoints, optimization profile changes, and 1-click rollback.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://torketoolkit.com/security.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://torketoolkit.com/security.html">
+    <meta property="og:site_name" content="TorkeToolkit">
+    <meta property="og:title" content="Security, Profiles &amp; Privacy — TorkeToolkit">
+    <meta property="og:description" content="Official SHA-256 checksums, VirusTotal links, Zero Telemetry network audit, and transparent Windows optimization profiles.">
+    <meta property="og:image" content="https://torketoolkit.com/source/shot-optimization.jpg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Security, Profiles & Privacy — TorkeToolkit",
+      "url": "https://torketoolkit.com/security.html",
+      "description": "Official SHA-256 checksums, VirusTotal reports, Zero Telemetry network transparency, optimization profile documentation, and privacy policy for TorkeToolkit.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "TorkeToolkit",
+        "url": "https://torketoolkit.com/"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=352">
+</head>
+
+<body>
+    <div class="bg-ambient"></div>
+
+    <div class="container">
+        <nav class="navbar">
+            <a href="index.html" class="nav-brand">
+                <img src="source/logo-t-transparent.png" alt="TorkeToolkit" style="width:24px;height:24px;vertical-align:middle;">
+                <span class="brand-text">Torke<span style="color:#60a5fa;">Toolkit</span></span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#integrity">SHA-256 &amp; VirusTotal</a></li>
+                <li><a href="#network">Zero Telemetry</a></li>
+                <li><a href="#profiles">Profiles &amp; Rollback</a></li>
+                <li><a href="#privacy">Privacy &amp; Creator</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="index.html#descargas" class="btn-nav-primary">Download</a>
+            </div>
+        </nav>
+
+        <header class="sec-hero">
+            <span class="creator-badge">Transparency · Verification · Safety</span>
+            <h1>Security, Optimization Profiles &amp; Privacy</h1>
+            <p>
+                Every Windows utility should be verifiable before you run it. Below you will find the official SHA-256 checksums, VirusTotal links, every network domain TorkeToolkit connects to, and the exact scope of each optimization profile.
+            </p>
+        </header>
+
+        <!-- 1. INTEGRITY & SMARTSCREEN -->
+        <section id="integrity" style="margin-bottom:44px;">
+            <div class="sec-grid">
+                <div class="sec-card">
+                    <h2>Official SHA-256 Checksums</h2>
+                    <p>Verify your download locally with PowerShell (<code>Get-FileHash .\file.exe -Algorithm SHA256</code>) or compare against our GitHub Release <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases/latest/download/SHA256SUMS.txt" target="_blank" rel="noopener" style="color:#38bdf8;">SHA256SUMS.txt</a>.</p>
+
+                    <strong style="color:#e2e8f0;font-size:0.86rem;">Installer Edition (Setup .exe)</strong>
+                    <div class="hash-box">
+                        <code>43e8c061be585f4310039ff0eb620efb5c187796128932385b19fa53138ebc07</code>
+                        <button type="button" class="dl-hash-btn" onclick="copyText('43e8c061be585f4310039ff0eb620efb5c187796128932385b19fa53138ebc07', this)">Copy</button>
+                    </div>
+                    <a href="https://www.virustotal.com/gui/file/43e8c061be585f4310039ff0eb620efb5c187796128932385b19fa53138ebc07" target="_blank" rel="noopener" class="dl-vt-link">Open Setup VirusTotal Report</a>
+
+                    <div style="height:16px;"></div>
+
+                    <strong style="color:#e2e8f0;font-size:0.86rem;">Portable Edition (Standalone .exe)</strong>
+                    <div class="hash-box">
+                        <code>2ac7075662c6daf48de214635f05fae1303e348c2f4e740bb21625c5a39c3da6</code>
+                        <button type="button" class="dl-hash-btn" onclick="copyText('2ac7075662c6daf48de214635f05fae1303e348c2f4e740bb21625c5a39c3da6', this)">Copy</button>
+                    </div>
+                    <a href="https://www.virustotal.com/gui/file/2ac7075662c6daf48de214635f05fae1303e348c2f4e740bb21625c5a39c3da6" target="_blank" rel="noopener" class="dl-vt-link">Open Portable VirusTotal Report</a>
+                </div>
+
+                <div class="sec-card">
+                    <h2>Windows SmartScreen &amp; False Positives</h2>
+                    <p>
+                        TorkeToolkit is independently developed and compiled as a native C# (.NET 10) self-contained x64 binary. Because it does not yet use a paid enterprise EV code-signing certificate, Windows Defender SmartScreen may display an <em>"Unknown publisher"</em> warning on newly released builds until reputation builds up.
+                    </p>
+                    <p style="margin-top:10px;">
+                        Similarly, 1–3 minor heuristic antivirus engines on VirusTotal occasionally flag unsigned .NET single-file executables or system-tuning utilities (such as registry/BCD/service tools) as generic heuristics. Every release is submitted directly to Microsoft Security Intelligence and published with verifiable SHA-256 hashes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ZERO TELEMETRY NETWORK AUDIT -->
+        <section id="network" style="margin-bottom:44px;">
+            <div class="sec-card">
+                <h2>Zero Telemetry — Exact Network Endpoints</h2>
+                <p>
+                    TorkeToolkit never collects analytics, usage telemetry, hardware fingerprints for tracking, or advertising identifiers. IT technicians are welcome to inspect traffic using Wireshark, GlassWire, or Fiddler. The application only contacts these official domains when triggered:
+                </p>
+                <div style="overflow-x:auto;">
+                    <table class="sec-table">
+                        <thead>
+                            <tr>
+                                <th>Domain</th>
+                                <th>Purpose</th>
+                                <th>When It Connects</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>api.github.com</code> / <code>github.com</code></td>
+                                <td>Check for official updates and download release binaries from <code>OptiRoder/TorkeToolkit-Suite</code>.</td>
+                                <td>On startup update check or manual update.</td>
+                            </tr>
+                            <tr>
+                                <td><code>payhip.com</code></td>
+                                <td>Verify commercial license keys via Payhip API v2 (<code>/api/v2/license/verify</code> &amp; <code>/usage</code>).</td>
+                                <td>Only when activating a Payhip license key.</td>
+                            </tr>
+                            <tr>
+                                <td><code>torketoolkit.com</code></td>
+                                <td>Official documentation links and PowerShell bootstrapper (<code>toolkit.ps1</code>).</td>
+                                <td>Only when opened by the user or running the PS1 script.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p style="margin-top:12px;font-size:0.84rem;">
+                    <em>Note: Optional user-initiated modules (such as the Official App Installer or Driver Center) connect directly to the official vendor CDNs you choose (e.g., Microsoft Update Catalog, NVIDIA, Winget/GitHub).</em>
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. PROFILES & 1-CLICK ROLLBACK -->
+        <section id="profiles" style="margin-bottom:44px;">
+            <div class="sec-card">
+                <h2>What Each Optimization Profile Changes &amp; 1-Click Rollback</h2>
+                <p>
+                    Before applying any system profile, TorkeToolkit automatically creates a <strong>Windows System Restore Point</strong> and exports a <strong>local Registry &amp; Service Snapshot</strong> so you can restore your exact previous configuration in 1 click.
+                </p>
+                <div class="sec-grid" style="margin-bottom:8px;">
+                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
+                        <h3>Minimal &amp; Safe</h3>
+                        <ul style="padding-left:18px;margin:8px 0 0;">
+                            <li>Disables non-essential Windows advertising, tips, and consumer suggestions.</li>
+                            <li>Trims background telemetry tasks without touching Windows Update, Defender, printing, or Microsoft Store.</li>
+                            <li>Applies safe power and I/O responsiveness defaults suitable for work and daily laptops.</li>
+                        </ul>
+                    </div>
+                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
+                        <h3>Recommended &amp; Gaming</h3>
+                        <ul style="padding-left:18px;margin:8px 0 0;">
+                            <li>Includes Safe profile plus MMCSS multimedia/gaming thread scheduling priorities.</li>
+                            <li>Optimizes GPU hardware scheduling, Game Mode, network throttling index, and timer resolution.</li>
+                            <li>Configures optional MSI-Mode and Game Booster process prioritization for smoother 1% Low FPS.</li>
+                        </ul>
+                    </div>
+                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
+                        <h3>Extreme &amp; Workshop Tools</h3>
+                        <ul style="padding-left:18px;margin:8px 0 0;">
+                            <li>Advanced BCD boot timer tuning, aggressive background service trimming, and optional Defender/Update controls (all reversible).</li>
+                            <li>Privacy Eraser Pro cleans browser caches, temp folders, and Windows traces on demand or on a weekly schedule.</li>
+                            <li>Every change is logged clearly and can be undone from the built-in Rollback / Restore Center.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PRIVACY POLICY & ABOUT CREATOR -->
+        <section id="privacy" style="margin-bottom:56px;">
+            <div class="sec-grid">
+                <div class="sec-card">
+                    <h2>Privacy Policy</h2>
+                    <ul style="padding-left:18px;margin:8px 0 0;">
+                        <li><strong>Zero Telemetry:</strong> TorkeToolkit does not send diagnostic metrics, crash dumps, or personal files to any remote server.</li>
+                        <li><strong>Local-Only Data:</strong> Hardware audits, PDF diagnostic reports, rollback snapshots, and encrypted license files (<code>license.dat</code> / <code>license_portable.dat</code>) stay strictly on your machine or USB drive.</li>
+                        <li><strong>Payments &amp; Licensing:</strong> Purchases are processed securely by Payhip. TorkeToolkit never sees or stores your payment card details.</li>
+                    </ul>
+                </div>
+
+                <div class="sec-card">
+                    <h2>About the Creator</h2>
+                    <p>
+                        TorkeToolkit is created and maintained by <strong>Roder (OptiRoder / Torke Precision Studio)</strong>, an independent Windows developer focused on clean C# (.NET 10) system utilities, hardware diagnostics, and practical tools for PC repair workshops.
+                    </p>
+                    <p style="margin-top:10px;">
+                        Have a security question, bug report, or workshop inquiry? Reach out directly:
+                    </p>
+                    <div class="creator-links" style="margin-top:14px;">
+                        <a href="mailto:optiroder@gmail.com?subject=TorkeToolkit%20Security%20%2F%20Support" class="btn-trust-outline">optiroder@gmail.com</a>
+                        <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/issues" target="_blank" rel="noopener" class="btn-trust-outline">GitHub Issues</a>
+                        <a href="index.html" class="btn-trust-outline">Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div><strong style="color:#fff;">TorkeToolkit</strong> — Transparent Windows Engineering by <strong>RODER</strong></div>
+                <div class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="index.html#descargas">Downloads</a>
+                    <a href="https://github.com/OptiRoder/TorkeToolkit-Suite/releases" target="_blank" rel="noopener">Releases</a>
+                    <a href="mailto:optiroder@gmail.com">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 RODER · Torke Precision Studio. Built with C# and .NET 10.
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function copyText(text, btn) {
+            navigator.clipboard.writeText(text).then(() => {
+                const orig = btn.textContent;
+                btn.textContent = 'Copied ✓';
+                btn.style.color = '#34d399';
+                setTimeout(() => {
+                    btn.textContent = orig;
+                    btn.style.color = '';
+                }, 1600);
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -23,4 +23,10 @@
       <image:title>TorkeToolkit IT Technician Workshop and PDF Diagnostic Reports</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://torketoolkit.com/security.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
