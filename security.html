@@ -39,7 +39,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=352">
+    <link rel="stylesheet" href="styles.css?v=353">
 </head>
 
 <body>
@@ -150,38 +150,205 @@
             </div>
         </section>
 
-        <!-- 3. PROFILES & 1-CLICK ROLLBACK -->
+        <!-- 3. PROFILES & 1-CLICK ROLLBACK (FULL TECHNICAL DISCLOSURE) -->
         <section id="profiles" style="margin-bottom:44px;">
             <div class="sec-card">
                 <h2>What Each Optimization Profile Changes &amp; 1-Click Rollback</h2>
                 <p>
-                    Before applying any system profile, TorkeToolkit automatically creates a <strong>Windows System Restore Point</strong> and exports a <strong>local Registry &amp; Service Snapshot</strong> so you can restore your exact previous configuration in 1 click.
+                    Click any profile below to expand the <strong>complete technical list</strong> of every Windows service, registry key, BCD boot flag, and power setting TorkeToolkit modifies or disables. Before applying any profile, TorkeToolkit automatically creates a <strong>Windows System Restore Point</strong> and exports a <strong>local Registry &amp; Service Snapshot</strong> for 1-click rollback.
                 </p>
-                <div class="sec-grid" style="margin-bottom:8px;">
-                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
-                        <h3>Minimal &amp; Safe</h3>
-                        <ul style="padding-left:18px;margin:8px 0 0;">
-                            <li>Disables non-essential Windows advertising, tips, and consumer suggestions.</li>
-                            <li>Trims background telemetry tasks without touching Windows Update, Defender, printing, or Microsoft Store.</li>
-                            <li>Applies safe power and I/O responsiveness defaults suitable for work and daily laptops.</li>
-                        </ul>
-                    </div>
-                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
-                        <h3>Recommended &amp; Gaming</h3>
-                        <ul style="padding-left:18px;margin:8px 0 0;">
-                            <li>Includes Safe profile plus MMCSS multimedia/gaming thread scheduling priorities.</li>
-                            <li>Optimizes GPU hardware scheduling, Game Mode, network throttling index, and timer resolution.</li>
-                            <li>Configures optional MSI-Mode and Game Booster process prioritization for smoother 1% Low FPS.</li>
-                        </ul>
-                    </div>
-                    <div class="sec-card" style="background:rgba(2,6,23,0.45);">
-                        <h3>Extreme &amp; Workshop Tools</h3>
-                        <ul style="padding-left:18px;margin:8px 0 0;">
-                            <li>Advanced BCD boot timer tuning, aggressive background service trimming, and optional Defender/Update controls (all reversible).</li>
-                            <li>Privacy Eraser Pro cleans browser caches, temp folders, and Windows traces on demand or on a weekly schedule.</li>
-                            <li>Every change is logged clearly and can be undone from the built-in Rollback / Restore Center.</li>
-                        </ul>
-                    </div>
+
+                <div class="profile-accordion-list">
+                    <!-- 1. MINIMAL -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag safe">Level 1 · Minimal</span>
+                                <span class="profile-summary-title">Minimal Optimization</span>
+                                <span class="profile-summary-sub">Timers, hibernation, event logs, telemetry &amp; input response</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Boot &amp; Power Commands</h4>
+                            <ul>
+                                <li><code>bcdedit /set useplatformtick yes</code> and <code>bcdedit /set disabledynamictick yes</code> (stable frame-time timers).</li>
+                                <li><code>powercfg -h off</code> (disables hibernation to reclaim <code>hiberfil.sys</code> disk space and reduce SSD writes).</li>
+                            </ul>
+                            <h4>Event Logs &amp; UI Responsiveness</h4>
+                            <ul>
+                                <li>Disables high-overhead Windows event logging channels via <code>wevtutil sl Application /e:false</code>, <code>Security /e:false</code>, and <code>System /e:false</code>.</li>
+                                <li>Faster shutdown &amp; keyboard response: <code>WaitToKillAppTimeout = 2000</code>, <code>AutoEndTasks = 1</code>, <code>KeyboardDelay = 0</code>, <code>KeyboardSpeed = 31</code>.</li>
+                            </ul>
+                            <h4>Registry Tweaks Applied</h4>
+                            <ul>
+                                <li>Disables background UWP apps &amp; Windows telemetry policies.</li>
+                                <li>Enables Fast Startup and applies base Intel &amp; NVIDIA graphics registry optimizations.</li>
+                            </ul>
+                            <h4>Services Disabled</h4>
+                            <ul>
+                                <li><strong>None</strong> — zero Windows services are disabled in Minimal mode.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- 2. SAFE -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag safe">Level 2 · Safe</span>
+                                <span class="profile-summary-title">Safe Optimization</span>
+                                <span class="profile-summary-sub">Everything in Minimal + 7 safe background services, Game DVR &amp; NTFS</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Includes</h4>
+                            <ul>
+                                <li>Everything in <strong>Level 1 (Minimal)</strong>.</li>
+                            </ul>
+                            <h4>Services Disabled (7 + TokenBroker)</h4>
+                            <div class="svc-chips">
+                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span class="svc-chip">TokenBroker (Start=4)</span>
+                            </div>
+                            <h4>Registry &amp; System Tweaks</h4>
+                            <ul>
+                                <li>Disables Game DVR background capture, Cortana, bloatware/ads suggestions, and Windows Network Throttling (Action Center remains enabled).</li>
+                                <li>Optimizes system/UI responsiveness, mouse &amp; keyboard input queues, Power Throttling OFF, NTFS cache, RAM memory management, Graphics Priority, and disables <code>LargeSystemCache</code> &amp; Windows Tracing.</li>
+                                <li>Disables <code>SettingSync</code> for <code>AppSync</code>, <code>BrowserSettings</code>, and <code>Credentials</code>; sets Explorer <code>SmartScreenEnabled = Off</code>.</li>
+                            </ul>
+                            <h4>Preserved</h4>
+                            <ul>
+                                <li>Microsoft Store, Winget, Windows Update, Windows Defender, Wi-Fi, Bluetooth, and Printing stay fully active.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- 3. RECOMMENDED -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag mid">Level 3 · Recommended</span>
+                                <span class="profile-summary-title">Recommended Optimization</span>
+                                <span class="profile-summary-sub">Safe Core + HAGS, MMCSS Gaming, Delivery Optimization, Cortana &amp; Location off</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Includes</h4>
+                            <ul>
+                                <li>Everything in <strong>Minimal</strong> + <strong>Safe Core Registry</strong>.</li>
+                            </ul>
+                            <h4>Services Disabled (16)</h4>
+                            <div class="svc-chips">
+                                <span class="svc-chip">WalletService</span><span class="svc-chip">vmicvss</span><span class="svc-chip">shpamsvc</span><span class="svc-chip">PhoneSvc</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RemoteAccess</span><span class="svc-chip">RetailDemo</span><span class="svc-chip">UmRdpService</span><span class="svc-chip">RasMan</span><span class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span class="svc-chip">RpcLocator</span><span class="svc-chip">WdiServiceHost</span><span class="svc-chip">WdiSystemHost</span><span class="svc-chip">DoSvc</span><span class="svc-chip">lfsvc</span>
+                            </div>
+                            <h4>Privacy, Search &amp; Cloud Bloat</h4>
+                            <ul>
+                                <li>Disables automatic Microsoft consumer bloatware (<code>DisableWindowsConsumerFeatures = 1</code>) while preserving Microsoft Store &amp; Winget.</li>
+                                <li>Disables Windows Update P2P Delivery Optimization (<code>DODownloadMode = 0</code>, <code>DoSvc</code> disabled).</li>
+                                <li>Disables Location &amp; Sensors policies (<code>DisableLocation = 1</code>, <code>DisableSensors = 1</code>, <code>lfsvc</code> disabled).</li>
+                                <li>Disables Cortana, Bing Web Search in Start Menu, Search history, Advertising ID, SIUF feedback prompts, Media Player tracking, and Start document tracking.</li>
+                            </ul>
+                            <h4>CPU, GPU &amp; Kernel RAM Priorities</h4>
+                            <ul>
+                                <li>IFEO interactive shell priority: <code>CpuPriorityClass = 3</code> (High) for <code>explorer.exe</code>, <code>ShellExperienceHost.exe</code>, <code>cmd.exe</code>; <code>CpuPriorityClass = 1</code> (Idle) for <code>MsMpEng.exe</code>.</li>
+                                <li>MMCSS <code>Tasks\Games</code>: <code>GPU Priority = 8</code>, <code>Priority = 6</code>, <code>Scheduling Category = High</code>, <code>SFIO Priority = High</code>, <code>Clock Rate = 10000</code>, <code>Background Only = False</code>.</li>
+                                <li>Enables HAGS (<code>HwSchMode = 2</code>), prevents Windows Update from overwriting GPU drivers (<code>ExcludeWUDriversInQualityUpdate = 1</code>), enables <code>DisablePagingExecutive</code> (keeps kernel/drivers in RAM), and disables advanced telemetry.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- 4. GAMING -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag game">Level 4 · Gaming</span>
+                                <span class="profile-summary-title">Gaming Pro Optimization</span>
+                                <span class="profile-summary-sub">Safe + Sustained CPU Boost, OneDrive removal, visual effects, Xbox &amp; 36+ background services</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Includes</h4>
+                            <ul>
+                                <li>Everything in <strong>Safe</strong> + all <strong>Tier 2 Power User / Gaming</strong> tweaks (HAGS, MMCSS Gaming, Kernel RAM, interactive CPU priority, Cortana/Web Search off, Delivery Optimization off).</li>
+                            </ul>
+                            <h4>Gaming, CPU Boost &amp; Visual Tweaks</h4>
+                            <ul>
+                                <li>Enables <strong>Sustained CPU Boost</strong> (<code>EPP 0%</code> on AC, aggressive Turbo Boost on AC, Core Unparking on AC, Power Throttling OFF).</li>
+                                <li>Disables Windows visual animations &amp; transparency, Game Bar, Xbox background software, UAC prompts, and applies CPU gaming priority &amp; mitigation tweaks.</li>
+                                <li>Disables SmartScreen (<code>EnableSmartScreen = 0</code>), Biometrics (<code>WbioSrvc</code>), Location/Sensors (<code>lfsvc</code>), <code>AllowTelemetry = 0</code>, and <code>SQMLogger = 0</code>.</li>
+                            </ul>
+                            <h4>OneDrive Removal</h4>
+                            <ul>
+                                <li>Stops and uninstalls OneDrive via <code>OneDriveSetup.exe /uninstall</code>, removes its Explorer sidebar CLSID, and disables OneDrive sync policies.</li>
+                            </ul>
+                            <h4>Additional Services Disabled (41 — VPN <code>RasMan</code> preserved)</h4>
+                            <div class="svc-chips">
+                                <span class="svc-chip">SessionEnv</span><span class="svc-chip">TermService</span><span class="svc-chip">UmRdpService</span><span class="svc-chip">RemoteRegistry</span><span class="svc-chip">RpcLocator</span><span class="svc-chip">WbioSrvc</span><span class="svc-chip">lfsvc</span><span class="svc-chip">DoSvc</span><span class="svc-chip">WdiServiceHost</span><span class="svc-chip">WdiSystemHost</span><span class="svc-chip">SysMain</span><span class="svc-chip">TapiSrv</span><span class="svc-chip">WpcMonSvc</span><span class="svc-chip">SEMgrSvc</span><span class="svc-chip">PNRPsvc</span><span class="svc-chip">WEPHOSTSVC</span><span class="svc-chip">p2psvc</span><span class="svc-chip">p2pimsvc</span><span class="svc-chip">Wecsvc</span><span class="svc-chip">SensorDataService</span><span class="svc-chip">SensrSvc</span><span class="svc-chip">perceptionsimulation</span><span class="svc-chip">StiSvc</span><span class="svc-chip">OneSyncSvc</span><span class="svc-chip">WMPNetworkSvc</span><span class="svc-chip">autotimesvc</span><span class="svc-chip">edgeupdate</span><span class="svc-chip">edgeupdatem</span><span class="svc-chip">MicrosoftEdgeElevationService</span><span class="svc-chip">ALG</span><span class="svc-chip">QWAVE</span><span class="svc-chip">IpxlatCfgSvc</span><span class="svc-chip">MapsBroker</span><span class="svc-chip">SensorService</span><span class="svc-chip">svsvc</span><span class="svc-chip">MSiSCSI</span><span class="svc-chip">Netlogon</span><span class="svc-chip">CscService</span><span class="svc-chip">tzautoupdate</span><span class="svc-chip">NfsClnt</span><span class="svc-chip">wisvc</span><span class="svc-chip">VaultSvc</span><span class="svc-chip">SharedRealitySvc</span><span class="svc-chip">lltdsvc</span><span class="svc-chip">TrkWks</span>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- 5. EXTREME -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag ext">Level 5 · Extreme</span>
+                                <span class="profile-summary-title">Extreme Optimization (Dedicated Gaming / Benchmark / Workshop)</span>
+                                <span class="profile-summary-sub">Gaming + Windows Update, Defender, Xbox, Bluetooth, Hyper-V, Search &amp; full telemetry off</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Includes</h4>
+                            <ul>
+                                <li>Everything in <strong>Level 4 (Gaming)</strong>.</li>
+                            </ul>
+                            <h4>Full Telemetry, Mitigations &amp; Auto-Maintenance</h4>
+                            <ul>
+                                <li>Disables <code>DiagTrack</code>, <code>diagsvc</code>, <code>DPS</code>, <code>TroubleshootingSvc</code>, <code>DsSvc</code>, <code>GpuEnergyDrv</code>, <code>AutoLogger-Diagtrack-Listener</code>, CEIP (<code>CEIPEnable = 0</code>), File History, Automatic Maintenance, and AppCompat PCA (<code>PcaSvc</code>, <code>DisablePCA = 1</code>, <code>DisableInventory = 1</code>).</li>
+                                <li>Disables CPU Spectre/Meltdown mitigations (<code>FeatureSettings = 1</code>, <code>FeatureSettingsOverride = 3</code>, <code>FeatureSettingsOverrideMask = 3</code>) for maximum raw CPU throughput.</li>
+                                <li>Disables all 10 Windows <code>SettingSync</code> groups + policies and disables implicit ink/handwriting telemetry.</li>
+                            </ul>
+                            <h4>Major Subsystems Disabled (All Reversible)</h4>
+                            <ul>
+                                <li><strong>Windows Update:</strong> <code>wuauserv</code>, <code>WaaSMedicSvc</code>, <code>PeerDistSvc</code>, <code>UsoSvc</code>, <code>DoSvc</code>, <code>BITS</code>.</li>
+                                <li><strong>Windows Defender:</strong> <code>WinDefend</code>, <code>WdNisSvc</code>, <code>Sense</code>, <code>SecurityHealthService</code>.</li>
+                                <li><strong>Xbox:</strong> <code>XboxNetApiSvc</code>, <code>XblGameSave</code>, <code>XblAuthManager</code>, <code>xbgm</code>, <code>XboxGipSvc</code>.</li>
+                                <li><strong>Bluetooth:</strong> <code>BTAGService</code>, <code>bthserv</code>, <code>BthAvctpSvc</code>, <code>NaturalAuthentication</code>, <code>BluetoothUserService</code>.</li>
+                                <li><strong>Hyper-V &amp; SmartCard:</strong> <code>HvHost</code>, <code>vmic*</code> (8 guest services), <code>SCardSvr</code>, <code>ScDeviceEnum</code>, <code>SCPolicySvc</code>, <code>CertPropSvc</code>.</li>
+                                <li><strong>Search, Indexing &amp; Other Services:</strong> <code>WSearch</code>, <code>Themes</code>, <code>WerSvc</code>, <code>BDESVC</code>, <code>defragsvc</code>, <code>W32Time</code>, <code>WinRM</code>, <code>ssh-agent</code>, <code>DisplayEnhancementService</code>, <code>dmwappushservice</code>, plus 12 per-user background services (<code>CDPUserSvc</code>, <code>CaptureService</code>, <code>ConsentUxUserSvc</code>, <code>PimIndexMaintenanceSvc</code>, <code>DevicePickerUserSvc</code>, <code>DevicesFlowUserSvc</code>, <code>BcastDVRUserService</code>, <code>MessagingService</code>, <code>OneSyncSvc</code>, <code>UserDataSvc</code>, <code>UnistoreSvc</code>, <code>BluetoothUserService</code>).</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- 6. PROTECTED & ROLLBACK -->
+                    <details class="profile-accordion">
+                        <summary>
+                            <div class="profile-summary-left">
+                                <span class="profile-tag safe">Safety Guard</span>
+                                <span class="profile-summary-title">Always Protected Components &amp; 1-Click Rollback</span>
+                                <span class="profile-summary-sub">What TorkeToolkit never breaks and how full restoration works</span>
+                            </div>
+                            <span class="profile-chevron">Expand details ▾</span>
+                        </summary>
+                        <div class="profile-body">
+                            <h4>Always Protected (Never Disabled)</h4>
+                            <ul>
+                                <li><strong>Text Input &amp; Search Typing:</strong> <code>ctfmon.exe</code>, <code>TextInputManagementService</code>, <code>TabletInputService</code>, <code>MsKeyboardFilter</code>.</li>
+                                <li><strong>Clipboard &amp; Notifications:</strong> <code>cbdhsvc</code> (Clipboard), <code>WpnService</code> / <code>WpnUserService</code> (Action Center).</li>
+                                <li><strong>Core Infrastructure &amp; Store/Winget:</strong> <code>Schedule</code> (Task Scheduler), <code>TimeBrokerSvc</code>, <code>AppXSvc</code>, <code>CryptSvc</code>, <code>ClipSVC</code>, <code>InstallService</code>, <code>LicenseManager</code>, <code>wlidsvc</code>, and the full <strong>Wi-Fi / Wireless Radio stack</strong>.</li>
+                            </ul>
+                            <h4>How 1-Click Rollback Works</h4>
+                            <ul>
+                                <li><strong>Automatic Restore Point:</strong> Created via Windows VSS before applying system profiles.</li>
+                                <li><strong>Registry &amp; Service Snapshot:</strong> Saved locally before modifications so individual tweaks or full profiles can be reverted cleanly.</li>
+                                <li><strong>Built-In Revert Action:</strong> Deletes custom <code>bcdedit</code> timer flags, restores boot timeout, re-enables hibernation (<code>powercfg -h on</code>), and restores default Windows service startup states.</li>
+                            </ul>
+                        </div>
+                    </details>
                 </div>
             </div>
         </section>
