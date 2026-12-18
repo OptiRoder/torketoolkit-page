@@ -1,0 +1,26 @@
+# TorkeToolkit
+
+> Native C# (.NET 10) Windows 10 & Windows 11 (x64) optimization, hardware telemetry, privacy cleanup, software installation, and IT repair workshop suite. Zero telemetry. One-time payment, no subscriptions.
+
+- Official Website: https://torketoolkit.com/
+- Public Releases & Changelog: https://github.com/OptiRoder/TorkeToolkit-Suite/releases
+- Quick PowerShell Bootstrapper: `irm https://torketoolkit.com/toolkit.ps1 | iex`
+- Developer: Roder (OptiRoder / Torke Precision Studio)
+
+## Core Capabilities
+- **System & Gaming Optimization:** Calibrated profiles (Minimal, Safe, Recommended, Gaming, Extreme) with automatic snapshot and 1-click full rollback.
+- **Real-Time Hardware Telemetry & HUD:** Native LibreHardwareMonitor sensors (CPU, GPU, RAM, storage temperatures, clocks, wattage) and lightweight overlay HUD.
+- **Privacy Eraser Pro & Weekly Autopilot:** Deep Windows and browser privacy/junk cleanup with optional scheduled weekly maintenance.
+- **Smart Software Installer:** Multi-threaded, ad-free installation of official Windows applications with automatic latest-version resolution.
+- **IT Technician & Workshop Tools:** Certified PDF hardware diagnostic reports (Before vs After), Portable USB Mode (no HWID lock), AES-256 file encryptor, PC-to-PC migration, Windows service repair, and PostInstall client automation.
+
+## Editions & Licensing (One-Time Payment)
+- **Tier 1 — Personal / Gamer ($4.99 USD):** 1 personal PC (HWID). Safe/Minimal optimization, RAM optimizer, junk cleaner, hardware monitor, official app installer, basic network tools.
+- **Tier 2 — Power User ($9.99 USD):** Up to 3 home PCs. Includes Personal plus Recommended/Gaming/Extreme profiles, Defender/Update/Telemetry control, advanced network/DNS repair, and BCD boot optimization.
+- **Tier 3 — Technician / Workshop ($19.99 USD):** Unlimited client PCs via Portable USB Mode. Full access including PDF diagnostic reports, AES-256 encryptor, unattended Windows service repair, PostInstall combos, and migration tools.
+
+## Security & Network Transparency
+TorkeToolkit contains zero telemetry, zero ads, and zero background tracking. It only connects to:
+1. `api.github.com` / `github.com` — Checking and downloading official application updates and releases.
+2. `payhip.com` — Validating commercial license keys.
+3. `torketoolkit.com` — Official documentation and PowerShell bootstrapper.
