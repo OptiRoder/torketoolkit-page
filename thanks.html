@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You — TorkeToolkit</title>
+    <link rel="icon" type="image/x-icon" href="source/icon.ico">
+    <link rel="icon" type="image/png" href="source/logo.png">
+    <meta name="theme-color" content="#07070d">
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=353">
+    <style>
+        .thanks-wrap {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 20px;
+        }
+        .thanks-card {
+            max-width: 560px;
+            width: 100%;
+            text-align: center;
+            padding: 44px 36px;
+            border-radius: 22px;
+            background: linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(11, 17, 30, 0.88));
+            border: 1px solid rgba(52, 211, 153, 0.32);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(16, 185, 129, 0.08);
+            animation: thanksFade 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        @keyframes thanksFade {
+            from { opacity: 0; transform: translateY(14px) scale(0.98); }
+            to   { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .thanks-icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 22px;
+            border-radius: 50%;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1.5px solid rgba(52, 211, 153, 0.45);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #34d399;
+        }
+        .thanks-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.28);
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+        }
+        .thanks-card h1 {
+            margin: 0 0 12px;
+            font-size: clamp(1.65rem, 3vw, 2.1rem);
+            color: #f8fafc;
+            line-height: 1.25;
+        }
+        .thanks-card p {
+            margin: 0 0 14px;
+            color: #94a3b8;
+            font-size: 0.96rem;
+            line-height: 1.65;
+        }
+        .thanks-sign {
+            margin-top: 18px;
+            font-size: 0.88rem;
+            color: #cbd5e1;
+            font-weight: 600;
+        }
+        .thanks-actions {
+            margin-top: 28px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
+        .btn-thanks-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 22px;
+            border-radius: 12px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #041118;
+            background: linear-gradient(90deg, #06b6d4, #10b981);
+            text-decoration: none;
+            transition: opacity 0.2s, transform 0.15s;
+        }
+        .btn-thanks-primary:hover {
+            opacity: 0.92;
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg-ambient"></div>
+
+    <main class="thanks-wrap">
+        <div class="thanks-card">
+            <div class="thanks-icon" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 6L9 17l-5-5"/>
+                </svg>
+            </div>
+
+            <span class="thanks-badge" id="thx-badge">Donation Received</span>
+            <h1 id="thx-title">Thank you for supporting TorkeToolkit!</h1>
+            <p id="thx-p1">
+                Your contribution directly helps keep TorkeToolkit 100% ad-free, fund official Windows code-signing certificates, and build new optimization &amp; PC repair tools.
+            </p>
+            <p id="thx-p2">
+                Independent projects only stay alive thanks to people like you. Truly appreciate your support!
+            </p>
+            <div class="thanks-sign" id="thx-sign">— Roder · Torke Precision Studio</div>
+
+            <div class="thanks-actions">
+                <a href="index.html" class="btn-thanks-primary" id="thx-btn-home">Back to TorkeToolkit</a>
+                <a href="index.html#descargas" class="btn-trust-outline" id="thx-btn-dl">Downloads</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            const saved = localStorage.getItem('torke_lang');
+            const navLang = (navigator.language || 'en').toLowerCase();
+            const lang = saved || (navLang.startsWith('es') ? 'es' : (navLang.startsWith('pt') ? 'pt' : 'en'));
+
+            const copy = {
+                es: {
+                    titleDoc: "Gracias — TorkeToolkit",
+                    badge: "Donación Recibida",
+                    title: "¡Mil gracias por apoyar TorkeToolkit!",
+                    p1: "Tu aporte ayuda directamente a mantener TorkeToolkit 100% libre de anuncios, financiar certificados oficiales de firma para Windows y seguir creando nuevas herramientas de optimización y taller.",
+                    p2: "Los proyectos independientes siguen creciendo gracias a personas como tú. ¡De verdad se agradece muchísimo!",
+                    sign: "— Roder · Torke Precision Studio",
+                    home: "Volver a TorkeToolkit",
+                    dl: "Descargas"
+                },
+                pt: {
+                    titleDoc: "Obrigado — TorkeToolkit",
+                    badge: "Doação Recebida",
+                    title: "Muito obrigado por apoiar o TorkeToolkit!",
+                    p1: "Sua contribuição ajuda a manter o TorkeToolkit 100% sem anúncios, financiar certificados oficiais de assinatura no Windows e criar novas ferramentas de otimização e manutenção.",
+                    p2: "Projetos independentes continuam vivos graças a pessoas como você. Muito obrigado!",
+                    sign: "— Roder · Torke Precision Studio",
+                    home: "Voltar ao TorkeToolkit",
+                    dl: "Downloads"
+                }
+            };
+
+            const t = copy[lang];
+            if (!t) return;
+            document.documentElement.lang = lang;
+            document.title = t.titleDoc;
+            document.getElementById('thx-badge').textContent = t.badge;
+            document.getElementById('thx-title').textContent = t.title;
+            document.getElementById('thx-p1').textContent = t.p1;
+            document.getElementById('thx-p2').textContent = t.p2;
+            document.getElementById('thx-sign').textContent = t.sign;
+            document.getElementById('thx-btn-home').textContent = t.home;
+            document.getElementById('thx-btn-dl').textContent = t.dl;
+        })();
+    </script>
+</body>
+
+</html>
