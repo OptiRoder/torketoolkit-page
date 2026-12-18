@@ -1,0 +1,65 @@
+name: IndexNow Auto-Ping
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.html'
+      - 'sitemap.xml'
+      - 'llms.txt'
+      - 'i18n.js'
+      - 'styles.css'
+      - 'toolkit.ps1'
+      - '.github/workflows/indexnow.yml'
+  workflow_dispatch:
+
+jobs:
+  notify-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Wait for GitHub Pages deploy
+        run: sleep 45
+
+      - name: Verify IndexNow key file is live
+        run: |
+          KEY="b7e4f29a8c1d4e6f903a5c8b2d1e7f4a"
+          STATUS=$(curl -s -o /dev/null -w "%{http_code}" "https://torketoolkit.com/${KEY}.txt")
+          echo "Key file HTTP status: $STATUS"
+          test "$STATUS" -eq 200
+
+      - name: Submit sitemap URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request, xml.etree.ElementTree as ET
+
+          key = "b7e4f29a8c1d4e6f903a5c8b2d1e7f4a"
+          host = "torketoolkit.com"
+
+          tree = ET.parse("sitemap.xml")
+          root = tree.getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [loc.text.strip() for loc in root.findall(".//sm:url/sm:loc", ns) if loc.text]
+          if not urls:
+              urls = [f"https://{host}/"]
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": f"https://{host}/{key}.txt",
+              "urlList": urls
+          }).encode("utf-8")
+
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST"
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              print(f"IndexNow HTTP {resp.status} for {len(urls)} URL(s): {urls}")
+              if resp.status not in (200, 202):
+                  raise SystemExit(f"Unexpected status: {resp.status}")
+          PY
