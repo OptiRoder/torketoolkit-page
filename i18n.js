@@ -4,7 +4,7 @@
 
 const I18N_DATA = {
     es: {
-        meta_title: "TorkeToolkit — Suite de Rendimiento, Mantenimiento y Taller para Windows",
+        meta_title: "TorkeToolkit — Optimizador y Suite de Taller Windows",
         meta_desc: "TorkeToolkit — Software nativo de optimización, Privacy Eraser Pro, instalador inteligente de programas, monitor en vivo y suite técnica para Windows 10 y 11. Sin suscripciones ni telemetría.",
         
         // Navbar
@@ -184,7 +184,7 @@ const I18N_DATA = {
     },
 
     en: {
-        meta_title: "TorkeToolkit — Windows Performance, Maintenance & Workshop Suite",
+        meta_title: "TorkeToolkit — Windows Optimizer & PC Repair Suite",
         meta_desc: "TorkeToolkit — Native optimization software, Privacy Eraser Pro, intelligent app installer, real-time hardware monitor, and IT workshop suite for Windows 10 & 11. No subscriptions, zero telemetry.",
         
         // Navbar
@@ -364,7 +364,7 @@ const I18N_DATA = {
     },
 
     pt: {
-        meta_title: "TorkeToolkit — Suite de Desempenho, Manutenção e Oficina para Windows",
+        meta_title: "TorkeToolkit — Otimizador e Suite de Oficina Windows",
         meta_desc: "TorkeToolkit — Software nativo de otimização, Privacy Eraser Pro, instalador inteligente de aplicativos, monitor em tempo real e suite técnica para Windows 10 e 11. Sem assinaturas nem telemetria.",
         
         // Navbar
