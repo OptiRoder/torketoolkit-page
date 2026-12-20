@@ -4,7 +4,7 @@
 
 const I18N_DATA = {
     es: {
-        meta_title: "TorkeToolkit — Optimizador y Suite de Taller Windows",
+        meta_title: "Torke Toolkit",
         meta_desc: "TorkeToolkit — Software nativo de optimización, Privacy Eraser Pro, instalador inteligente de programas, monitor en vivo y suite técnica para Windows 10 y 11. Sin suscripciones ni telemetría.",
         
         // Navbar
@@ -185,14 +185,14 @@ const I18N_DATA = {
         socials_tag: "Comunidad y Novedades",
         socials_title: "Redes Sociales Oficiales",
         socials_sub: "Sigue nuestros canales oficiales para comparativas de FPS, changelogs y tutoriales de optimización en Windows.",
-        social_coming_soon: "@TorkeToolkit · Próximamente",
+        social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: ¡Enlace disponible muy pronto!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Suite Profesional de Optimización by <strong>RODER</strong>",
         footer_rights: "© 2026 RODER. Todos los derechos reservados. Desarrollado con C# y .NET 10."
     },
 
     en: {
-        meta_title: "TorkeToolkit — Windows Optimizer & PC Repair Suite",
+        meta_title: "Torke Toolkit",
         meta_desc: "TorkeToolkit — Native optimization software, Privacy Eraser Pro, intelligent app installer, real-time hardware monitor, and IT workshop suite for Windows 10 & 11. No subscriptions, zero telemetry.",
         
         // Navbar
@@ -373,14 +373,14 @@ const I18N_DATA = {
         socials_tag: "Community & Updates",
         socials_title: "Official Social Media",
         socials_sub: "Follow our official channels for FPS benchmark comparisons, update changelogs, and Windows optimization tutorials.",
-        social_coming_soon: "@TorkeToolkit · Coming Soon",
+        social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: Official link coming soon!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Professional Optimization Suite by <strong>RODER</strong>",
         footer_rights: "© 2026 RODER. All rights reserved. Built with C# & .NET 10."
     },
 
     pt: {
-        meta_title: "TorkeToolkit — Otimizador e Suite de Oficina Windows",
+        meta_title: "Torke Toolkit",
         meta_desc: "TorkeToolkit — Software nativo de otimização, Privacy Eraser Pro, instalador inteligente de aplicativos, monitor em tempo real e suite técnica para Windows 10 e 11. Sem assinaturas nem telemetria.",
         
         // Navbar
@@ -561,7 +561,7 @@ const I18N_DATA = {
         socials_tag: "Comunidade e Novidades",
         socials_title: "Redes Sociais Oficiais",
         socials_sub: "Siga nossos canais oficiais para comparativos de FPS, changelogs e tutoriais de otimização no Windows.",
-        social_coming_soon: "@TorkeToolkit · Em Breve",
+        social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: Link oficial disponível em breve!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Suite Profissional de Otimização by <strong>RODER</strong>",
         footer_rights: "© 2026 RODER. Todos os direitos reservados. Desenvolvido com C# e .NET 10."
