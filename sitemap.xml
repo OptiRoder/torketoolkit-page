@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://torketoolkit.com/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -15,8 +15,36 @@
       <image:title>TorkeToolkit Gaming Pro and FPS Latency Booster</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-cputuner.webp</image:loc>
+      <image:title>TorkeToolkit Universal x86 CPU and GPU Precision Tuner</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-gameplans.webp</image:loc>
+      <image:title>TorkeToolkit Per-Game Optimization Plans with Auto Backup</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-ram.webp</image:loc>
+      <image:title>TorkeToolkit MemEngine Pro and Ultra-Low RAM Optimizer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-battery.webp</image:loc>
+      <image:title>TorkeToolkit Extreme Battery Saver and Power Telemetry</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-apps.webp</image:loc>
+      <image:title>TorkeToolkit Built-in Apps, Uninstaller Pro and Driver Center</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-cleaner.webp</image:loc>
+      <image:title>TorkeToolkit Privacy Eraser Pro and Deep Windows Cleaner</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://torketoolkit.com/source/shot-installer.webp</image:loc>
       <image:title>TorkeToolkit 5x Multi-Threaded Windows App Installer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://torketoolkit.com/source/shot-monitor.webp</image:loc>
+      <image:title>TorkeToolkit Live Hardware Monitor and Power Oscilloscope</image:title>
     </image:image>
     <image:image>
       <image:loc>https://torketoolkit.com/source/shot-technician.webp</image:loc>
@@ -25,7 +53,7 @@
   </url>
   <url>
     <loc>https://torketoolkit.com/security.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
