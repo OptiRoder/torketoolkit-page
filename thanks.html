@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=353">
+    <link rel="stylesheet" href="styles.css?v=370">
     <style>
         .thanks-wrap {
             min-height: 100vh;
@@ -26,28 +26,23 @@
             max-width: 560px;
             width: 100%;
             text-align: center;
-            padding: 44px 36px;
-            border-radius: 22px;
-            background: linear-gradient(145deg, rgba(15, 23, 42, 0.94), rgba(11, 17, 30, 0.88));
-            border: 1px solid rgba(52, 211, 153, 0.32);
-            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 40px rgba(16, 185, 129, 0.08);
-            animation: thanksFade 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-        @keyframes thanksFade {
-            from { opacity: 0; transform: translateY(14px) scale(0.98); }
-            to   { opacity: 1; transform: translateY(0) scale(1); }
+            padding: 40px 34px;
+            border-radius: 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-default);
+            box-shadow: var(--shadow-card);
         }
         .thanks-icon {
-            width: 72px;
-            height: 72px;
-            margin: 0 auto 22px;
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
             border-radius: 50%;
-            background: rgba(16, 185, 129, 0.14);
-            border: 1.5px solid rgba(52, 211, 153, 0.45);
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.35);
             display: flex;
             align-items: center;
             justify-content: center;
-            color: #34d399;
+            color: #10b981;
         }
         .thanks-badge {
             display: inline-block;
@@ -55,29 +50,29 @@
             font-weight: 700;
             letter-spacing: 0.08em;
             text-transform: uppercase;
-            color: #34d399;
-            background: rgba(16, 185, 129, 0.12);
-            border: 1px solid rgba(16, 185, 129, 0.28);
-            padding: 4px 12px;
-            border-radius: 999px;
+            color: var(--text-secondary);
+            background: var(--bg-control);
+            border: 1px solid var(--border-subtle);
+            padding: 4px 10px;
+            border-radius: 6px;
             margin-bottom: 14px;
         }
         .thanks-card h1 {
             margin: 0 0 12px;
             font-size: clamp(1.65rem, 3vw, 2.1rem);
-            color: #f8fafc;
+            color: var(--text-primary);
             line-height: 1.25;
         }
         .thanks-card p {
             margin: 0 0 14px;
-            color: #94a3b8;
+            color: var(--text-secondary);
             font-size: 0.96rem;
             line-height: 1.65;
         }
         .thanks-sign {
             margin-top: 18px;
             font-size: 0.88rem;
-            color: #cbd5e1;
+            color: var(--text-primary);
             font-weight: 600;
         }
         .thanks-actions {
@@ -92,17 +87,17 @@
             align-items: center;
             gap: 8px;
             padding: 11px 22px;
-            border-radius: 12px;
+            border-radius: 8px;
             font-size: 0.9rem;
-            font-weight: 700;
-            color: #041118;
-            background: linear-gradient(90deg, #06b6d4, #10b981);
+            font-weight: 600;
+            color: #ffffff;
+            background: var(--accent-blue);
+            border: 1px solid var(--accent-light);
             text-decoration: none;
-            transition: opacity 0.2s, transform 0.15s;
+            transition: background-color 0.16s ease;
         }
         .btn-thanks-primary:hover {
-            opacity: 0.92;
-            transform: translateY(-1px);
+            background: var(--accent-light);
         }
     </style>
 </head>
