@@ -21,6 +21,9 @@
 
 ## Security & Network Transparency
 TorkeToolkit contains zero telemetry, zero ads, and zero background tracking. It only connects to:
-1. `api.github.com` / `github.com` — Checking and downloading official application updates and releases.
+1. `api.github.com` / `github.com` — Checking and downloading official application updates, releases, and the open-source Microsoft WHQL-signed `PawnIO` hardware sensor driver (`namazso/PawnIO.Setup`) when not already installed.
 2. `payhip.com` — Validating commercial license keys.
 3. `torketoolkit.com` — Official documentation and PowerShell bootstrapper.
+
+## Copyright & Brand Notice
+© 2026 TorkeToolkit™ by RODER. All rights reserved. The TorkeToolkit™ name, "T" logo, and visual brand assets are proprietary.

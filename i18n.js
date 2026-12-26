@@ -212,7 +212,7 @@ const I18N_DATA = {
         social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: ¡Enlace disponible muy pronto!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Suite Profesional de Optimización by <strong>RODER</strong>",
-        footer_rights: "© 2026 RODER. Todos los derechos reservados. Desarrollado con C# y .NET 10."
+        footer_rights: "© 2026 TorkeToolkit™ por RODER. Todos los derechos reservados. Nombre y logotipo son propiedad exclusiva."
     },
 
     en: {
@@ -424,7 +424,7 @@ const I18N_DATA = {
         social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: Official link coming soon!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Professional Optimization Suite by <strong>RODER</strong>",
-        footer_rights: "© 2026 RODER. All rights reserved. Built with C# & .NET 10."
+        footer_rights: "© 2026 TorkeToolkit™ by RODER. All rights reserved. Brand name & logo are proprietary."
     },
 
     pt: {
@@ -636,7 +636,7 @@ const I18N_DATA = {
         social_coming_soon: "@torketoolkit",
         placeholder_notice: "{0}: Link oficial disponível em breve!",
         footer_desc_html: "<strong style=\"color:#fff;\">TorkeToolkit</strong> — Suite Profissional de Otimização by <strong>RODER</strong>",
-        footer_rights: "© 2026 RODER. Todos os direitos reservados. Desenvolvido com C# e .NET 10."
+        footer_rights: "© 2026 TorkeToolkit™ por RODER. Todos os direitos reservados. Nome e logotipo são propriedade exclusiva."
     }
 };
 
