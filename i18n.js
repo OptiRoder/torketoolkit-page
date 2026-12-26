@@ -28,7 +28,7 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Oficial",
-        hero_title_html: "La Suite Definitiva de <span class=\"gradient-text\">Rendimiento, Mantenimiento</span> y Taller para Windows",
+        hero_title_html: "Suite de <span class=\"gradient-text\">Rendimiento, Mantenimiento</span> y Taller para Windows",
         hero_sub: "Software nativo en C# (.NET 10) que optimiza la latencia del sistema, instala aplicaciones sin publicidad, diagnostica hardware en tiempo real y genera informes técnicos en PDF. Cero telemetría. Sin suscripciones mensuales.",
         hero_btn_installer: "Descargar Instalador (.exe)",
         hero_btn_portable: "Versión Portable (Sin instalación)",
@@ -240,7 +240,7 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Official",
-        hero_title_html: "The Ultimate <span class=\"gradient-text\">Performance, Maintenance</span> & Workshop Suite for Windows",
+        hero_title_html: "<span class=\"gradient-text\">Performance, Maintenance</span> & Workshop Suite for Windows",
         hero_sub: "Native C# (.NET 10) application that optimizes system latency, installs software clean and ad-free, diagnoses hardware in real time, and generates certified technical PDF reports. Zero telemetry. No monthly subscriptions.",
         hero_btn_installer: "Download Installer (.exe)",
         hero_btn_portable: "Portable Edition (No install)",
@@ -260,7 +260,7 @@ const I18N_DATA = {
 
         // Showcase
         showcase_tag: "Explore the Interface",
-        showcase_title: "Engineered for Ultimate Control & Clarity",
+        showcase_title: "Engineered for Precision Control & Clarity",
         showcase_sub: "A sleek modern dark aesthetic crafted for demanding gamers and professional IT technicians.",
         tab_opt: "Optimization",
         tab_gaming: "Gaming Pro",
@@ -452,7 +452,7 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Oficial",
-        hero_title_html: "A Suite Definitiva de <span class=\"gradient-text\">Desempenho, Manutenção</span> e Oficina para Windows",
+        hero_title_html: "Suite de <span class=\"gradient-text\">Desempenho, Manutenção</span> e Oficina para Windows",
         hero_sub: "Software nativo em C# (.NET 10) que otimiza a latência do sistema, instala aplicativos sem anúncios, diagnostica hardware em tempo real e gera relatórios técnicos em PDF. Zero telemetria. Sem assinaturas mensais.",
         hero_btn_installer: "Baixar Instalador (.exe)",
         hero_btn_portable: "Versão Portátil (Sem instalação)",

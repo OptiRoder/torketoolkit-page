@@ -126,7 +126,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="source/shot-optimization.webp?v=360" imagesrcset="source/shot-optimization.webp?v=360 1x, source/shot-optimization-2x.webp?v=360 2x">
-    <link rel="stylesheet" href="styles.css?v=370">
+    <link rel="stylesheet" href="styles.css?v=371">
     <style id="skeleton-critical-css">
         #page-skeleton {
             position: fixed;
@@ -249,15 +249,14 @@
     <!-- Fondo dinámico sutil -->
     <div class="bg-ambient"></div>
 
-    <div class="container">
-
-        <!-- ============================================================
-             NAVBAR
-             ============================================================ -->
-        <nav class="navbar">
+    <!-- ============================================================
+         NAVBAR (Full-bleed sticky top: 0)
+         ============================================================ -->
+    <nav class="navbar">
+        <div class="navbar-inner">
             <a href="#" class="nav-brand">
                 <img src="source/logo-t-transparent.png" alt="TorkeToolkit" style="width:24px;height:24px;vertical-align:middle;">
-                <span class="brand-text">Torke<span style="color:#60a5fa;">Toolkit</span></span>
+                <span class="brand-text">Torke<span class="brand-accent">Toolkit</span></span>
             </a>
 
             <ul class="nav-links">
@@ -311,21 +310,24 @@
                     <span data-i18n="nav_download_btn">Descargar</span>
                 </a>
             </div>
-        </nav>
+        </div>
+    </nav>
+
+    <div class="container">
 
         <!-- ============================================================
              HERO SECTION
              ============================================================ -->
         <header class="hero">
             <h1 data-i18n-html="hero_title_html">
-                The Ultimate <span class="gradient-text">Performance, Maintenance</span> &amp; Workshop Suite for Windows
+                <span class="gradient-text">Performance, Maintenance</span> &amp; Workshop Suite for Windows
             </h1>
 
             <p class="hero-sub" data-i18n="hero_sub">
                 Native C# (.NET 10) application that optimizes system latency, installs software clean and ad-free, diagnoses hardware in real time, and generates certified technical PDF reports. Zero telemetry. No monthly subscriptions.
             </p>
 
-            <!-- Hero Action Buttons -->
+            <!-- Hero Action Buttons (Solo 2 CTAs principales) -->
             <div class="hero-cta">
                 <a href="#descargas" class="btn-cta-installer">
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
@@ -345,40 +347,6 @@
                 </a>
             </div>
 
-            <!-- Quick Links: GitHub Docs, Donations & Socials Placeholder -->
-            <div class="hero-sub-actions">
-                <a href="https://github.com/OptiRoder/TorkeToolkit-Suite#readme" target="_blank" rel="noopener" class="btn-sub-action docs">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-                        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-                    </svg>
-                    <span data-i18n="hero_btn_docs">Documentation on GitHub</span>
-                </a>
-                <a href="#donaciones" class="btn-sub-action donate">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
-                    </svg>
-                    <span data-i18n="hero_btn_donate">Donate / Support</span>
-                </a>
-                <a href="#redes" class="btn-sub-action socials">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                        <circle cx="18" cy="5" r="3"/>
-                        <circle cx="6" cy="12" r="3"/>
-                        <circle cx="18" cy="19" r="3"/>
-                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
-                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-                    </svg>
-                    <span data-i18n="hero_btn_socials">Official Socials</span>
-                </a>
-                <a href="mailto:support@torketoolkit.com?subject=TorkeToolkit%20-%20Bug%20Report" class="btn-sub-action bug-report">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                        <polyline points="22,6 12,13 2,6"/>
-                    </svg>
-                    <span data-i18n="hero_btn_bug">Report a Bug</span>
-                </a>
-            </div>
-
             <!-- PowerShell 1-Click Launch -->
             <div class="command-wrapper">
                 <span class="command-label" data-i18n="hero_cmd_label">O inicia al instante desde PowerShell (Administrador):</span>
@@ -393,6 +361,10 @@
                         <span data-i18n="hero_copy_btn">Copiar</span>
                     </button>
                 </div>
+                <a href="https://github.com/OptiRoder/TorkeToolkit-Suite#readme" target="_blank" rel="noopener" class="hero-docs-link">
+                    <span data-i18n="hero_btn_docs">Documentation on GitHub</span>
+                    <span aria-hidden="true">→</span>
+                </a>
             </div>
 
             <!-- Trust Badges -->
@@ -486,14 +458,9 @@
                 </button>
             </div>
 
-            <!-- Mockup Window Frame -->
+            <!-- Mockup Window Frame (Cabecera tecnica Windows 36px — cero puntitos macOS) -->
             <div class="mockup-window" id="showcase-mockup">
                 <div class="mockup-header">
-                    <div class="window-dots">
-                        <span class="dot dot-red"></span>
-                        <span class="dot dot-yellow"></span>
-                        <span class="dot dot-green"></span>
-                    </div>
                     <div class="mockup-title" id="mockup-header-title">TorkeToolkit — Módulo de Optimización de Sistema</div>
                     <div class="carousel-counter" id="carousel-counter">1 / 14</div>
                 </div>
@@ -607,50 +574,50 @@
 
             <div class="features-grid">
                 <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        <h3 data-i18n="feat_1_title">Optimización de Latencia y BCD</h3>
                     </div>
-                    <h3 data-i18n="feat_1_title">Optimización de Latencia y BCD</h3>
                     <p data-i18n="feat_1_desc">Reduce tiempos de respuesta en juegos y aplicaciones pesadas. Ajusta el registro MMCSS, prioridades de CPU, paginación de memoria RAM y aceleración de arranque en Windows.</p>
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon cyan">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                        <h3 data-i18n="feat_2_title">Instalador de Software Inteligente</h3>
                     </div>
-                    <h3 data-i18n="feat_2_title">Instalador de Software Inteligente</h3>
                     <p data-i18n="feat_2_desc">Descarga directa de los navegadores, plataformas de juegos y herramientas más populares. Sin paquetes de telemetría adicionales, con cola multihilo y barra de progreso real.</p>
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon emerald">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                        <h3 data-i18n="feat_3_title">Snapshots y Reversibilidad Total</h3>
                     </div>
-                    <h3 data-i18n="feat_3_title">Snapshots y Reversibilidad Total</h3>
                     <p data-i18n="feat_3_desc">Crea copias de seguridad del registro, puntos de restauración del sistema y snapshots de configuración antes de cualquier cambio. Reviértelo todo en 1 clic ante cualquier imprevisto.</p>
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon amber">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><line x1="10" y1="9" x2="8" y2="9"/></svg>
+                        <h3 data-i18n="feat_4_title">Informes Técnicos en PDF</h3>
                     </div>
-                    <h3 data-i18n="feat_4_title">Informes Técnicos en PDF</h3>
                     <p data-i18n="feat_4_desc">Ideal para talleres y técnicos: genera reportes vectoriales certificados en PDF con especificaciones del equipo, diagnóstico S.M.A.R.T. de discos y estado de mantenimiento para tus clientes.</p>
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        <h3 data-i18n="feat_5_title">Modo USB Portable Técnico</h3>
                     </div>
-                    <h3 data-i18n="feat_5_title">Modo USB Portable Técnico</h3>
                     <p data-i18n="feat_5_desc">Lleva la suite completa en tu pendrive USB. Ejecútala en tantas computadoras de clientes como necesites sin necesidad de instalar o dejar residuos en el sistema.</p>
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon emerald">
-                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <div class="feature-head">
+                        <svg class="feature-icon-inline" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                        <h3 data-i18n="feat_6_title">Cero Telemetría y Criptografía Ed25519</h3>
                     </div>
-                    <h3 data-i18n="feat_6_title">Cero Telemetría y Criptografía Ed25519</h3>
                     <p data-i18n="feat_6_desc">Tu privacidad es sagrada. La aplicación no recopila datos de navegación, contraseñas ni archivos. El sistema de licencias funciona offline mediante firmas asimétricas de alta seguridad.</p>
                 </div>
             </div>
@@ -668,18 +635,15 @@
 
             <div class="download-grid">
                 
-                <!-- Opción 1: Con Instalador (Recomendado) -->
+                <!-- Opción 1: Con Instalador (Recomendado — badge inline dentro del header) -->
                 <div class="dl-card featured">
-                    <div class="dl-badge-recommend" data-i18n="dl_c1_badge">Recomendado</div>
                     <div>
                         <div class="dl-header">
-                            <div class="dl-icon-badge">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                            </div>
-                            <div>
+                            <div class="dl-header-title-row">
                                 <h3 data-i18n="dl_c1_title">Instalador Oficial</h3>
-                                <span class="dl-tag" data-i18n="dl_c1_sub">Setup Asistido · .EXE (~47 MB)</span>
+                                <span class="dl-badge-inline" data-i18n="dl_c1_badge">Recomendado</span>
                             </div>
+                            <span class="dl-tag" data-i18n="dl_c1_sub">Setup Asistido · .EXE (~47 MB)</span>
                         </div>
                         <p class="dl-desc" data-i18n="dl_c1_desc">
                             Instalación estándar guiada para Windows. Integra accesos directos en el Escritorio, menú Inicio y desinstalador completo en el Panel de Control.
@@ -725,13 +689,10 @@
                 <div class="dl-card">
                     <div>
                         <div class="dl-header">
-                            <div class="dl-icon-badge">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                            </div>
-                            <div>
+                            <div class="dl-header-title-row">
                                 <h3 data-i18n="dl_c2_title">Edición Portable</h3>
-                                <span class="dl-tag" data-i18n="dl_c2_sub">Sin Instalación · Standalone / ZIP (~47 MB)</span>
                             </div>
+                            <span class="dl-tag" data-i18n="dl_c2_sub">Sin Instalación · Standalone / ZIP (~47 MB)</span>
                         </div>
                         <p class="dl-desc" data-i18n="dl_c2_desc">
                             Ideal para técnicos, soporte a domicilio o uso rápido. Extrae y ejecuta directamente en cualquier PC o pendrive USB sin alterar el registro.
@@ -862,11 +823,13 @@
                     <a href="https://payhip.com/b/0G4JD" class="btn-pricing outline payhip-buy-button" data-theme="none" data-product="0G4JD" target="_blank" rel="noopener" data-i18n="p1_btn">Adquirir Nivel 1</a>
                 </div>
 
-                <!-- Tier 2: Power User (Popular) -->
+                <!-- Tier 2: Power User (Popular — badge inline dentro de la cabecera) -->
                 <div class="pricing-card popular">
-                    <div class="pricing-badge-popular" data-i18n="p2_badge">Más Popular</div>
                     <div class="pricing-top">
-                        <div class="pricing-tier-tag" data-i18n="p2_tag">Nivel 2 · Avanzado</div>
+                        <div class="pricing-tier-row">
+                            <div class="pricing-tier-tag" data-i18n="p2_tag">Nivel 2 · Avanzado</div>
+                            <span class="pricing-badge-inline" data-i18n="p2_badge">Más Popular</span>
+                        </div>
                         <h3 class="pricing-title" data-i18n="p2_title">Power User</h3>
                         <p class="pricing-desc" data-i18n="p2_desc">El balance definitivo de rendimiento extremo, desbloqueo de red y control total del sistema.</p>
                         
@@ -975,7 +938,7 @@
                 <div class="faq-item active">
                     <button class="faq-question" onclick="toggleFaq(this)">
                         <span data-i18n="faq_q1">¿Es seguro aplicar estas optimizaciones en mi sistema?</span>
-                        <span class="faq-icon">↓</span>
+                        <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="faq-answer">
                         <p data-i18n="faq_a1">Sí. A diferencia de scripts masivos de internet que rompen servicios críticos, TorkeToolkit fue diseñado con filtros de seguridad y categorías progresivas (Minimal, Safe, Gaming). Además, antes de aplicar cambios profundos, el software cuenta con un sistema automático de Puntos de Restauración y Snapshots de registro para revertir todo en 1 clic.</p>
@@ -985,7 +948,7 @@
                 <div class="faq-item">
                     <button class="faq-question" onclick="toggleFaq(this)">
                         <span data-i18n="faq_q2">¿Cuál es la diferencia entre la versión Portable y el Instalador?</span>
-                        <span class="faq-icon">↓</span>
+                        <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="faq-answer">
                         <p data-i18n="faq_a2">Ambas contienen exactamente las mismas funciones y rendimiento. La versión Portable no requiere instalación y puede ejecutarse directamente desde una memoria USB o cualquier carpeta. El Instalador (.exe) agrega accesos directos en el menú Inicio, escritorio y soporte de desinstalación limpia desde el Panel de Control.</p>
@@ -995,7 +958,7 @@
                 <div class="faq-item">
                     <button class="faq-question" onclick="toggleFaq(this)">
                         <span data-i18n="faq_q3">¿Cómo funciona el Nivel 3 para Técnicos y Talleres?</span>
-                        <span class="faq-icon">↓</span>
+                        <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="faq-answer">
                         <p data-i18n="faq_a3">El Nivel 3 incluye autorización expresa para que técnicos de soporte lleven su clave en modo pendrive USB y realicen tareas de formateo, optimización, post-instalación de programas y diagnóstico en computadoras ilimitadas de sus clientes, además de poder generar el informe técnico en PDF con el logotipo y datos del taller.</p>
@@ -1005,7 +968,7 @@
                 <div class="faq-item">
                     <button class="faq-question" onclick="toggleFaq(this)">
                         <span data-i18n="faq_q4">¿Funciona en Windows 10 y Windows 11?</span>
-                        <span class="faq-icon">↓</span>
+                        <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="faq-answer">
                         <p data-i18n="faq_a4">Sí, es compatible tanto con Windows 10 como con Windows 11 en sus arquitecturas de 64 bits (x64), incluyendo ediciones Home, Pro, Enterprise y LTSC.</p>
@@ -1015,7 +978,7 @@
                 <div class="faq-item">
                     <button class="faq-question" onclick="toggleFaq(this)">
                         <span data-i18n="faq_q5">¿Qué pasa si formateo mi ordenador o cambio componentes?</span>
-                        <span class="faq-icon">↓</span>
+                        <svg class="faq-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="faq-answer">
                         <p data-i18n="faq_a5">El identificador de hardware (HWID) utiliza un algoritmo tolerante de huella digital de placa base y procesador. Formatear el disco duro o reinstalar Windows mantendrá tu activación intacta automáticamente.</p>
@@ -1025,51 +988,25 @@
         </section>
 
         <!-- ============================================================
-             DONATIONS & SUPPORT SECTION
+             DONATIONS & SUPPORT SECTION (1 solo panel compacto unificado)
              ============================================================ -->
         <section class="donate-section" id="donaciones">
-            <div class="section-head">
-                <span class="section-tag" data-i18n="donate_tag">Support Independent Development</span>
-                <h2 class="section-title" data-i18n="donate_title">Donate &amp; Support TorkeToolkit</h2>
-                <p class="section-subtitle" data-i18n="donate_sub">
-                    Your contribution helps keep TorkeToolkit 100% ad-free, fund EV code-signing certificates, and develop new Windows optimization tools.
-                </p>
-            </div>
-
-            <!-- TODO: Reemplaza los href="#" de abajo con tus enlaces reales de PayPal, Ko-fi, etc. -->
-            <div class="donate-grid">
-                <div class="donate-card">
-                    <div class="donate-icon paypal">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-                    </div>
-                    <h3 data-i18n="donate_c1_title">PayPal Donation</h3>
-                    <p data-i18n="donate_c1_desc">Direct one-time contribution of any amount to support ongoing engineering and maintenance.</p>
+            <div class="donate-panel">
+                <div class="donate-panel-copy">
+                    <span class="section-tag" data-i18n="donate_tag">Support Independent Development</span>
+                    <h2 class="donate-panel-title" data-i18n="donate_title">Donate &amp; Support TorkeToolkit</h2>
+                    <p class="donate-panel-desc" data-i18n="donate_sub">
+                        Your contribution helps keep TorkeToolkit 100% ad-free, fund EV code-signing certificates, and develop new Windows optimization tools.
+                    </p>
+                </div>
+                <div class="donate-panel-actions">
                     <a href="https://www.paypal.com/donate/?hosted_button_id=B2XNDR5Z88E8U" target="_blank" rel="noopener" class="btn-donate paypal-btn" data-i18n="donate_c1_btn">Donate with PayPal</a>
-                </div>
-
-                <div class="donate-card featured-donate">
-                    <div class="donate-icon kofi">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
-                    </div>
-                    <h3 data-i18n="donate_c2_title">Ko-fi / Buy Me a Coffee</h3>
-                    <p data-i18n="donate_c2_desc">Fuel late-night coding sessions, bug fixes, and driver database expansions with a quick coffee.</p>
                     <a href="https://ko-fi.com/torketoolkit" target="_blank" rel="noopener" class="btn-donate kofi-btn" data-i18n="donate_c2_btn">Support on Ko-fi</a>
-                </div>
-
-                <div class="donate-card">
-                    <div class="donate-icon github">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    </div>
-                    <h3 data-i18n="donate_c3_title">GitHub Star &amp; Sponsor</h3>
-                    <p data-i18n="donate_c3_desc">Leave a star on our official repository or share TorkeToolkit with gamers and IT technicians.</p>
                     <a href="https://github.com/OptiRoder/TorkeToolkit-Suite" target="_blank" rel="noopener" class="btn-donate github-btn" data-i18n="donate_c3_btn">Star on GitHub</a>
                 </div>
             </div>
         </section>
 
-        <!-- ============================================================
-             SOCIAL MEDIA & COMMUNITY (PLACEHOLDER)
-             ============================================================ -->
         <!-- ============================================================
              ABOUT THE CREATOR
              ============================================================ -->
@@ -1090,65 +1027,38 @@
             </div>
         </section>
 
+        <!-- ============================================================
+             SOCIAL MEDIA BAR (Compacta y monocromatica — sin 5 tarjetas gigantes)
+             ============================================================ -->
         <section class="socials-section" id="redes">
-            <div class="section-head">
-                <span class="section-tag" data-i18n="socials_tag">Community &amp; Updates</span>
-                <h2 class="section-title" data-i18n="socials_title">Official Social Media</h2>
-                <p class="section-subtitle" data-i18n="socials_sub">
-                    Follow our official channels for FPS benchmark comparisons, update changelogs, and Windows optimization tutorials.
-                </p>
-            </div>
+            <div class="socials-bar">
+                <span class="socials-bar-label" data-i18n="socials_title">Official Social Media</span>
+                <div class="socials-grid">
+                    <a href="https://www.youtube.com/@torketoolkit" target="_blank" rel="noopener" class="social-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                        <span>YouTube</span>
+                    </a>
 
-            <div class="socials-grid">
-                <a href="https://www.youtube.com/@torketoolkit" target="_blank" rel="noopener" class="social-pill youtube">
-                    <span class="social-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-                    </span>
-                    <div>
-                        <strong>YouTube</strong>
-                        <small>@torketoolkit</small>
-                    </div>
-                </a>
+                    <a href="https://www.tiktok.com/@torketoolkit" target="_blank" rel="noopener" class="social-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        <span>TikTok</span>
+                    </a>
 
-                <a href="https://www.tiktok.com/@torketoolkit" target="_blank" rel="noopener" class="social-pill tiktok">
-                    <span class="social-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                    </span>
-                    <div>
-                        <strong>TikTok / Shorts</strong>
-                        <small>@torketoolkit</small>
-                    </div>
-                </a>
+                    <a href="https://x.com/torketoolkit" target="_blank" rel="noopener" class="social-pill">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+                        <span>X (Twitter)</span>
+                    </a>
 
-                <a href="https://x.com/torketoolkit" target="_blank" rel="noopener" class="social-pill twitter">
-                    <span class="social-icon">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
-                    </span>
-                    <div>
-                        <strong>X (Twitter)</strong>
-                        <small>@torketoolkit</small>
-                    </div>
-                </a>
+                    <a href="https://github.com/OptiRoder/TorkeToolkit-Suite" target="_blank" rel="noopener" class="social-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        <span>GitHub</span>
+                    </a>
 
-                <a href="https://github.com/OptiRoder/TorkeToolkit-Suite" target="_blank" rel="noopener" class="social-pill github">
-                    <span class="social-icon">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                    </span>
-                    <div>
-                        <strong>GitHub</strong>
-                        <small>OptiRoder/TorkeToolkit-Suite</small>
-                    </div>
-                </a>
-
-                <a href="mailto:support@torketoolkit.com?subject=TorkeToolkit%20-%20Bug%20Report" class="social-pill bug-mail">
-                    <span class="social-icon bug">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.88 1.88"/><path d="M14.12 3.88L16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
-                    </span>
-                    <div>
-                        <strong data-i18n="hero_btn_bug">Report a Bug</strong>
-                        <small>support@torketoolkit.com</small>
-                    </div>
-                </a>
+                    <a href="mailto:support@torketoolkit.com?subject=TorkeToolkit%20-%20Bug%20Report" class="social-pill">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2l1.88 1.88"/><path d="M14.12 3.88L16 2"/><path d="M9 7.13v-1a3.003 3.003 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6"/><path d="M12 20v-9"/><path d="M6.53 9C4.6 8.8 3 7.1 3 5"/><path d="M6 13H2"/><path d="M3 21c0-2.1 1.7-3.9 3.8-4"/><path d="M20.97 5c0 2.1-1.6 3.8-3.5 4"/><path d="M22 13h-4"/><path d="M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
+                        <span data-i18n="hero_btn_bug">Report a Bug</span>
+                    </a>
+                </div>
             </div>
         </section>
 
@@ -1188,7 +1098,7 @@
     <script type="text/javascript" src="https://payhip.com/payhip.js" async></script>
 
     <!-- Multi-Language i18n Engine (ES, EN, PT) -->
-    <script src="i18n.js?v=360"></script>
+    <script src="i18n.js?v=371"></script>
 
     <!-- ============================================================
          SCRIPTS: TABS, AUTO-CAROUSEL, FAQ, COPY & GITHUB RELEASES
