@@ -1,6 +1,6 @@
 # TorkeToolkit
 
-> Native C# (.NET 10) Windows 10 & Windows 11 (x64) optimization, hardware telemetry, privacy cleanup, software installation, and IT repair workshop suite. Zero telemetry. One-time payment, no subscriptions.
+> All-in-one native C# (.NET 10) Windows 10 & Windows 11 (x64) toolkit that saves hours of manual setup and maintenance: system optimization, hardware telemetry, driver center, privacy cleanup, 5x batch app installer, and IT repair workshop suite. Available in 7 languages (EN, ES, PT, DE, FR, ZH, RU). Zero telemetry. One-time payment, no subscriptions.
 
 - Official Website: https://torketoolkit.com/
 - Public Releases & Changelog: https://github.com/OptiRoder/TorkeToolkit-Suite/releases

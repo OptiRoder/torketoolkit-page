@@ -28,8 +28,8 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Oficial",
-        hero_title_html: "Suite de <span class=\"gradient-text\">Rendimiento, Mantenimiento</span> y Taller para Windows",
-        hero_sub: "Software nativo en C# (.NET 10) que optimiza la latencia del sistema, instala aplicaciones sin publicidad, diagnostica hardware en tiempo real y genera informes técnicos en PDF. Cero telemetría. Sin suscripciones mensuales.",
+        hero_title_html: "Suite Todo en Uno de <span class=\"gradient-text\">Rendimiento, Mantenimiento</span> y Taller para Windows",
+        hero_sub: "Ahorra horas de configuración y mantenimiento manual en un solo programa nativo en C# (.NET 10). Optimiza la latencia, instala aplicaciones por lotes sin publicidad, actualiza drivers, diagnostica hardware en tiempo real y genera informes PDF. Cero telemetría. Sin suscripciones.",
         hero_btn_installer: "Descargar Instalador (.exe)",
         hero_btn_portable: "Versión Portable (Sin instalación)",
         hero_btn_docs: "Ver Documentación en GitHub",
@@ -240,8 +240,8 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Official",
-        hero_title_html: "<span class=\"gradient-text\">Performance, Maintenance</span> & Workshop Suite for Windows",
-        hero_sub: "Native C# (.NET 10) application that optimizes system latency, installs software clean and ad-free, diagnoses hardware in real time, and generates certified technical PDF reports. Zero telemetry. No monthly subscriptions.",
+        hero_title_html: "All-in-One <span class=\"gradient-text\">Performance, Maintenance</span> & Workshop Suite for Windows",
+        hero_sub: "Save hours of manual setup and maintenance in a single native C# (.NET 10) app. Optimize system latency, batch-install software ad-free, update drivers, diagnose hardware in real time, and export certified PDF reports. Zero telemetry. No subscriptions.",
         hero_btn_installer: "Download Installer (.exe)",
         hero_btn_portable: "Portable Edition (No install)",
         hero_btn_docs: "Documentation on GitHub",
@@ -452,8 +452,8 @@ const I18N_DATA = {
 
         // Hero
         hero_badge: "TorkeToolkit Oficial",
-        hero_title_html: "Suite de <span class=\"gradient-text\">Desempenho, Manutenção</span> e Oficina para Windows",
-        hero_sub: "Software nativo em C# (.NET 10) que otimiza a latência do sistema, instala aplicativos sem anúncios, diagnostica hardware em tempo real e gera relatórios técnicos em PDF. Zero telemetria. Sem assinaturas mensais.",
+        hero_title_html: "Suite Tudo-em-Um de <span class=\"gradient-text\">Desempenho, Manutenção</span> e Oficina para Windows",
+        hero_sub: "Economize horas de configuração e manutenção manual em um único programa nativo em C# (.NET 10). Otimize a latência, instale aplicativos em lote sem anúncios, atualize drivers, diagnostique hardware em tempo real e gere relatórios PDF. Zero telemetria. Sem assinaturas.",
         hero_btn_installer: "Baixar Instalador (.exe)",
         hero_btn_portable: "Versão Portátil (Sem instalação)",
         hero_btn_docs: "Documentação no GitHub",
