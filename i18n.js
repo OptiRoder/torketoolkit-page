@@ -692,10 +692,19 @@ function setLanguage(lang) {
         }
     });
 
-    // Update Language UI Selector
+    // Update Language UI Selector (flag + label)
     const labelEl = document.getElementById('lang-current-label');
     if (labelEl && LANG_CONFIG[lang]) {
         labelEl.textContent = LANG_CONFIG[lang].label;
+    }
+
+    const activeFlagHost = document.getElementById('lang-current-flag');
+    const selectedOpt = document.querySelector(`.lang-option[data-lang="${lang}"]`);
+    if (activeFlagHost && selectedOpt) {
+        const optFlag = selectedOpt.querySelector('.lang-flag-svg');
+        if (optFlag) {
+            activeFlagHost.innerHTML = optFlag.outerHTML;
+        }
     }
 
     document.querySelectorAll('.lang-option').forEach(opt => {

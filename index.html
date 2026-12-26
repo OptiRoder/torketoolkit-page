@@ -127,7 +127,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="preload" as="image" href="source/shot-optimization.webp?v=360" imagesrcset="source/shot-optimization.webp?v=360 1x, source/shot-optimization-2x.webp?v=360 2x">
-    <link rel="stylesheet" href="styles.css?v=371">
+    <link rel="stylesheet" href="styles.css?v=372">
     <style id="skeleton-critical-css">
         #page-skeleton {
             position: fixed;
@@ -276,25 +276,27 @@
                 <!-- Selector Multilingüe: ES, EN, PT -->
                 <div class="lang-selector-wrapper">
                     <button class="lang-selector-btn" id="lang-btn" onclick="toggleLangMenu(event)" aria-label="Change language">
-                        <svg class="lang-globe-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <span id="lang-current-flag" style="display:inline-flex;align-items:center;">
+                            <svg class="lang-flag-svg" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#B22234"/><path d="M0,2h20M0,4.8h20M0,7.6h20M0,10.4h20M0,13.2h20" stroke="#fff" stroke-width="1.15"/><rect width="8.5" height="7.6" fill="#3C3B6E"/></svg>
+                        </span>
                         <span class="lang-label" id="lang-current-label">EN</span>
                         <svg class="lang-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
                     </button>
                     <div class="lang-dropdown" id="lang-dropdown">
                         <button class="lang-option active" data-lang="en" onclick="changeLanguage('en')">
-                            <span class="lang-code-pill">EN</span>
+                            <svg class="lang-flag-svg" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#B22234"/><path d="M0,2h20M0,4.8h20M0,7.6h20M0,10.4h20M0,13.2h20" stroke="#fff" stroke-width="1.15"/><rect width="8.5" height="7.6" fill="#3C3B6E"/></svg>
                             <div class="lang-option-text">
                                 <strong>English</strong>
                             </div>
                         </button>
                         <button class="lang-option" data-lang="es" onclick="changeLanguage('es')">
-                            <span class="lang-code-pill">ES</span>
+                            <svg class="lang-flag-svg" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#AA151B"/><rect y="3.5" width="20" height="7" fill="#F1BF00"/></svg>
                             <div class="lang-option-text">
                                 <strong>Español</strong>
                             </div>
                         </button>
                         <button class="lang-option" data-lang="pt" onclick="changeLanguage('pt')">
-                            <span class="lang-code-pill">PT</span>
+                            <svg class="lang-flag-svg" viewBox="0 0 20 14" aria-hidden="true"><rect width="20" height="14" fill="#009C3B"/><polygon points="10,2 18,7 10,12 2,7" fill="#FFDF00"/><circle cx="10" cy="7" r="2.7" fill="#002776"/></svg>
                             <div class="lang-option-text">
                                 <strong>Português</strong>
                             </div>
@@ -1099,7 +1101,7 @@
     <script type="text/javascript" src="https://payhip.com/payhip.js" async></script>
 
     <!-- Multi-Language i18n Engine (ES, EN, PT) -->
-    <script src="i18n.js?v=373"></script>
+    <script src="i18n.js?v=374"></script>
 
     <!-- ============================================================
          SCRIPTS: TABS, AUTO-CAROUSEL, FAQ, COPY & GITHUB RELEASES
